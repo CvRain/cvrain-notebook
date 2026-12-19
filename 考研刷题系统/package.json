@@ -1,0 +1,35 @@
+{
+  "name": "hunau-kaoyan-quiz",
+  "version": "2.0.0",
+  "description": "多题库刷题、智能组卷与模拟卷复盘系统 — NestJS + React + SQLite",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"pnpm run dev:server\" \"pnpm run dev:web\"",
+    "dev:server": "tsc -p tsconfig.json && node --watch dist/server/main.js",
+    "dev:web": "vite --port 5173 --host",
+    "build:server": "tsc -p tsconfig.json",
+    "build:web": "vite build",
+    "build": "pnpm run build:server && pnpm run build:web",
+    "start": "node dist/server/main.js",
+    "bank:rebuild": "python3 build_bank.py"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.0.12",
+    "@nestjs/core": "^11.0.12",
+    "@nestjs/platform-express": "^11.0.12",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}
