@@ -1,0 +1,6028 @@
+{
+  "meta": {
+    "title": "计算机网络（341 网络技术与应用）— 客观题",
+    "subject": "计算机网络（341 网络技术与应用）",
+    "category": "objective",
+    "categoryLabel": "客观题（固定选项）",
+    "sources": [
+      "考研刷题系统（341 网络技术分章练习与模拟卷）"
+    ],
+    "total": 191,
+    "byType": {
+      "单选题": 110,
+      "多选题": 27,
+      "判断题": 54
+    },
+    "bySource": {
+      "考研刷题系统": 191
+    },
+    "exportedAt": "2026-12-24"
+  },
+  "questions": [
+    {
+      "id": "net-obj-0001",
+      "sourceId": "q-0583",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "计算机网络向用户提供的最重要的功能是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "连通性和共享"
+        },
+        {
+          "key": "B",
+          "text": "提高计算机的运算速度"
+        },
+        {
+          "key": "C",
+          "text": "扩大计算机的存储容量"
+        },
+        {
+          "key": "D",
+          "text": "降低通信费用"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "教材 1.1 指出，计算机网络向用户提供的最重要的功能有两个，即连通性和共享（教材第 1 章 1.1，印刷页 1—2）。B、C、D 都不是计算机网络的主要功能。"
+    },
+    {
+      "id": "net-obj-0002",
+      "sourceId": "q-0584",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "互联网基础结构发展的第一阶段是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "从单个网络 ARPANET 向互连网发展"
+        },
+        {
+          "key": "B",
+          "text": "建成三级结构的互联网"
+        },
+        {
+          "key": "C",
+          "text": "形成多层次 ISP 结构的互联网"
+        },
+        {
+          "key": "D",
+          "text": "进入移动互联网时代"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "互联网基础结构发展分三个阶段：第一阶段从单个网络 ARPANET 向互连网发展；第二阶段建成三级结构（主干网、地区网、校园网）的互联网；第三阶段形成多层次 ISP 结构的互联网（教材 1.2.2，印刷页 5—7）。"
+    },
+    {
+      "id": "net-obj-0003",
+      "sourceId": "q-0585",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "关于 internet 与 Internet 的说法，正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "小写 internet 泛指多个计算机网络互连而成的网络"
+        },
+        {
+          "key": "B",
+          "text": "大写 Internet 泛指任意互连网"
+        },
+        {
+          "key": "C",
+          "text": "二者含义完全相同，可以混用"
+        },
+        {
+          "key": "D",
+          "text": "小写 internet 必须使用 TCP/IP 协议"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "以小写字母 i 开始的 internet（互连网）是通用名词，泛指由多个计算机网络互连而成的网络，协议可以任意选择；以大写字母 I 开始的 Internet（互联网）是专有名词，指采用 TCP/IP 协议族的全球最大特定互连网（教材 1.2.2，印刷页 6—7）。B、C、D 均错。"
+    },
+    {
+      "id": "net-obj-0004",
+      "sourceId": "q-0586",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "按覆盖范围由大到小排列，正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "广域网、城域网、局域网、个人区域网"
+        },
+        {
+          "key": "B",
+          "text": "局域网、城域网、广域网、个人区域网"
+        },
+        {
+          "key": "C",
+          "text": "城域网、广域网、局域网、个人区域网"
+        },
+        {
+          "key": "D",
+          "text": "个人区域网、局域网、城域网、广域网"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "按覆盖范围，计算机网络分为广域网 WAN、城域网 MAN、局域网 LAN 和个人区域网 PAN，由大到小依次为广域网、城域网、局域网、个人区域网（教材 1.5，印刷页 19—20）。"
+    },
+    {
+      "id": "net-obj-0005",
+      "sourceId": "q-0587",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "电路交换通信的三个阶段依次是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "建立连接、通信、释放连接"
+        },
+        {
+          "key": "B",
+          "text": "存储、转发、确认"
+        },
+        {
+          "key": "C",
+          "text": "采样、量化、编码"
+        },
+        {
+          "key": "D",
+          "text": "封装、传输、解封装"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "电路交换必须经过“建立连接—通信—释放连接”三个阶段，通信过程中用户始终独占端到端通信资源（教材 1.3.2，印刷页 12—14）。B 是报文交换和分组交换的存储转发过程，C 是 PCM 的三个步骤，D 是分层封装的描述。"
+    },
+    {
+      "id": "net-obj-0006",
+      "sourceId": "q-0588",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列不属于分组交换主要优点的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "高效"
+        },
+        {
+          "key": "B",
+          "text": "灵活"
+        },
+        {
+          "key": "C",
+          "text": "迅速"
+        },
+        {
+          "key": "D",
+          "text": "通信中独占端到端信道"
+        }
+      ],
+      "answer": "D",
+      "answerText": "D。",
+      "analysis": "分组交换的主要优点是高效、灵活、迅速、可靠（教材 1.3.2，印刷页 15—16）。D 错误：分组交换在通信前不必占用一条端到端的通信资源，而是在哪段链路上传送才占用那段链路；“独占端到端信道”是电路交换的特点。"
+    },
+    {
+      "id": "net-obj-0007",
+      "sourceId": "q-0589",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "发送时延的计算公式是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据长度 / 发送速率"
+        },
+        {
+          "key": "B",
+          "text": "信道长度 / 传播速率"
+        },
+        {
+          "key": "C",
+          "text": "数据长度 × 带宽"
+        },
+        {
+          "key": "D",
+          "text": "传播时延 × 带宽"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "发送时延 = 数据长度（bit）/ 发送速率（bit/s），它发生在机器内部的发送器中，与帧长成正比、与发送速率成反比（教材 1.6.1，印刷页 22）。B 是传播时延公式，D 是时延带宽积公式。"
+    },
+    {
+      "id": "net-obj-0008",
+      "sourceId": "q-0590",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "传播时延与下列哪个因素无关（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "信道长度"
+        },
+        {
+          "key": "B",
+          "text": "传播速率"
+        },
+        {
+          "key": "C",
+          "text": "发送速率"
+        },
+        {
+          "key": "D",
+          "text": "传输媒体"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "传播时延 = 信道长度 / 电磁波在信道中的传播速率，它发生在机器外部的传输媒体上，与信号发送速率无关（教材 1.6.1，印刷页 22—23）。A、B、D 都与传播时延有关。"
+    },
+    {
+      "id": "net-obj-0009",
+      "sourceId": "q-0591",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "时延带宽积表示（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "链路上可容纳的比特数"
+        },
+        {
+          "key": "B",
+          "text": "网络每秒处理的分组数"
+        },
+        {
+          "key": "C",
+          "text": "链路的物理长度（米）"
+        },
+        {
+          "key": "D",
+          "text": "网络的误码率"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "时延带宽积 = 传播时延 × 带宽，表示链路上可容纳的比特数，又称“以比特为单位的链路长度”（教材 1.6.1，印刷页 24—25）。"
+    },
+    {
+      "id": "net-obj-0010",
+      "sourceId": "q-0592",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "关于往返时间 RTT，下列说法正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "只包括发送时延"
+        },
+        {
+          "key": "B",
+          "text": "包括链路传播时间、末端处理时间、路由器排队和处理时间"
+        },
+        {
+          "key": "C",
+          "text": "与网络拥塞程度无关"
+        },
+        {
+          "key": "D",
+          "text": "等于单向传播时延"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "RTT 是从发送方发送数据开始、到发送方收到接收方确认所经历的时间；互联网中的 RTT 还包括各中间节点的处理时延、排队时延以及转发数据时的发送时延（教材 1.6.1，印刷页 25）。A 只取了一部分，C、D 均错。"
+    },
+    {
+      "id": "net-obj-0011",
+      "sourceId": "q-0593",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "计算机网络的性能指标包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "速率"
+        },
+        {
+          "key": "B",
+          "text": "带宽"
+        },
+        {
+          "key": "C",
+          "text": "吞吐量"
+        },
+        {
+          "key": "D",
+          "text": "显示器分辨率"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "教材 1.6.1 介绍常用的 7 个性能指标：速率、带宽、吞吐量、时延、时延带宽积、往返时间 RTT 和利用率。D 显示器分辨率属于显示设备指标，不是网络性能指标。"
+    },
+    {
+      "id": "net-obj-0012",
+      "sourceId": "q-0594",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "关于三种交换方式，下列说法正确的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "电路交换通信前必须建立连接"
+        },
+        {
+          "key": "B",
+          "text": "报文交换以整个报文为传输单位"
+        },
+        {
+          "key": "C",
+          "text": "分组交换的每个分组可以独立选择路由"
+        },
+        {
+          "key": "D",
+          "text": "电路交换的线路利用率高，适合传送突发性计算机数据"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "A 正确：电路交换通信前必须先建立连接；B 正确：报文交换以整个报文为传输单位；C 正确：分组交换的每个分组携带首部，可独立选择传输路径（教材 1.3.2）。D 错误：电路交换线路利用率往往很低，不适合传送突发性的计算机数据。"
+    },
+    {
+      "id": "net-obj-0013",
+      "sourceId": "q-0595",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "关于带宽与吞吐量，下列说法正确的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "带宽可以指信号的频带宽度，单位是 Hz"
+        },
+        {
+          "key": "B",
+          "text": "计算机网络中的带宽常指最高数据率，单位是 bit/s"
+        },
+        {
+          "key": "C",
+          "text": "吞吐量是单位时间内实际通过的数据量"
+        },
+        {
+          "key": "D",
+          "text": "吞吐量在任何情况下都等于带宽"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "A、B 正确：带宽有频域（Hz）和时域（bit/s）两种意义；C 正确：吞吐量是单位时间内实际通过的数据量；D 错误：吞吐量受带宽、网络负载和拥塞等影响，通常小于带宽，并不总是等于带宽（教材 1.6.1）。"
+    },
+    {
+      "id": "net-obj-0014",
+      "sourceId": "q-0596",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "计算机网络的“资源”只包括硬件，不包括软件和数据。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "计算机网络中的资源包括硬件资源、软件资源和数据资源。",
+      "answerText": "×。改正：计算机网络中的资源包括硬件资源、软件资源和数据资源。",
+      "analysis": "教材 1.1 指出，计算机网络中的资源包括硬件、软件和数据，资源共享是计算机网络的重要功能之一。"
+    },
+    {
+      "id": "net-obj-0015",
+      "sourceId": "q-0597",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "小写 internet（互连网）是一个通用名词，泛指由多个计算机网络互连而成的网络。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "小写 internet 是通用名词，泛指由多个计算机网络互连而成的网络，网络之间的通信协议可以任意选择（教材 1.2.2，印刷页 6—7）。"
+    },
+    {
+      "id": "net-obj-0016",
+      "sourceId": "q-0598",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "电路交换在通信过程中独占端到端通信资源，但用它传送突发性的计算机数据时线路利用率往往很低。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "电路交换在通信过程中独占端到端的通信资源，时延小；但计算机数据具有突发性，线路空闲时资源被浪费，因此线路传输效率往往很低（教材 1.3.2，印刷页 12—14）。"
+    },
+    {
+      "id": "net-obj-0017",
+      "sourceId": "q-0599",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "分组交换采用存储转发方式，分组在各路由器需要排队，可能带来排队时延。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "分组交换采用存储转发方式，分组在各路由器需要先排队、查表再转发，因此会带来排队时延；通信量过大时排队时延会显著增大（教材 1.3.2、1.6.1）。"
+    },
+    {
+      "id": "net-obj-0018",
+      "sourceId": "q-0600",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "发送时延与信道长度有关，传播时延与发送速率有关。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "发送时延与数据长度和发送速率有关，与信道长度无关；传播时延与信道长度和传播速率有关，与发送速率无关。",
+      "answerText": "×。改正：发送时延与数据长度和发送速率有关，与信道长度无关；传播时延与信道长度和传播速率有关，与发送速率无关。",
+      "analysis": "教材 1.6.1（印刷页 22—23）把两种时延的区别作为重点：发送时延发生在机器内部发送器，传播时延发生在传输媒体上。"
+    },
+    {
+      "id": "net-obj-0019",
+      "sourceId": "q-0601",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第01章-计算机网络基本概念与性能指标",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "信道利用率越高越好，应尽量接近 100%。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "信道利用率并非越高越好，利用率过高时时延会迅速增加，一般控制信道利用率不超过 50%。",
+      "answerText": "×。改正：信道利用率并非越高越好，利用率过高时时延会迅速增加，一般控制信道利用率不超过 50%。",
+      "analysis": "教材 1.6.1（印刷页 25—26）根据排队论指出，当网络利用率接近最大值时，网络时延趋于无穷大，因此 ISP 通常控制信道利用率不超过 50%（式 1-5）。"
+    },
+    {
+      "id": "net-obj-0020",
+      "sourceId": "q-0606",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "网络协议的三要素是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "语法、语义和同步"
+        },
+        {
+          "key": "B",
+          "text": "硬件、软件和协议"
+        },
+        {
+          "key": "C",
+          "text": "速率、带宽和时延"
+        },
+        {
+          "key": "D",
+          "text": "物理层、网络层和运输层"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "网络协议由语法、语义和同步（时序）三个要素组成（教材 1.7.2，印刷页 28—29）。语法规定数据与控制信息的格式；语义规定发出何种控制信息、完成何种动作及做出何种应答；同步规定事件实现顺序。"
+    },
+    {
+      "id": "net-obj-0021",
+      "sourceId": "q-0607",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "计算机网络体系结构的定义是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "计算机网络各层及其协议的集合"
+        },
+        {
+          "key": "B",
+          "text": "网络中的硬件设备及其连接方式"
+        },
+        {
+          "key": "C",
+          "text": "网络操作系统和应用程序的集合"
+        },
+        {
+          "key": "D",
+          "text": "网络拓扑结构与传输媒体的统称"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "计算机网络体系结构是计算机网络各层及其协议的集合，即网络的分层结构与各层协议的统称（教材 1.7.1，印刷页 27—28）。B、C、D 分别只涉及硬件、软件或拓扑，都不完整。"
+    },
+    {
+      "id": "net-obj-0022",
+      "sourceId": "q-0608",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在 OSI 参考模型中，负责为两台主机中进程之间提供端到端可靠传输的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络层"
+        },
+        {
+          "key": "B",
+          "text": "运输层"
+        },
+        {
+          "key": "C",
+          "text": "数据链路层"
+        },
+        {
+          "key": "D",
+          "text": "会话层"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "运输层负责向两台主机中进程之间的通信提供通用的数据传输服务，可实现端到端的可靠传输（TCP）；网络层主要提供主机到主机的路由与转发，数据链路层负责相邻节点间的帧传输（教材 1.7.3）。"
+    },
+    {
+      "id": "net-obj-0023",
+      "sourceId": "q-0609",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "OSI 参考模型自下而上第三层是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据链路层"
+        },
+        {
+          "key": "B",
+          "text": "网络层"
+        },
+        {
+          "key": "C",
+          "text": "运输层"
+        },
+        {
+          "key": "D",
+          "text": "会话层"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "OSI 参考模型自下而上为物理层、数据链路层、网络层、运输层、会话层、表示层、应用层，第三层是网络层（教材 1.7.3，印刷页 29—32）。"
+    },
+    {
+      "id": "net-obj-0024",
+      "sourceId": "q-0610",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP/IP 体系结构中，网际层的核心协议是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "IP"
+        },
+        {
+          "key": "B",
+          "text": "TCP"
+        },
+        {
+          "key": "C",
+          "text": "UDP"
+        },
+        {
+          "key": "D",
+          "text": "HTTP"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "TCP/IP 体系结构的网际层使用 IP 协议，它是整个 TCP/IP 体系的核心（教材 1.7.5，印刷页 36）。TCP、UDP 属于运输层，HTTP 属于应用层。"
+    },
+    {
+      "id": "net-obj-0025",
+      "sourceId": "q-0611",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在五层原理体系结构中，数据链路层的协议数据单元是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "比特"
+        },
+        {
+          "key": "B",
+          "text": "帧"
+        },
+        {
+          "key": "C",
+          "text": "分组"
+        },
+        {
+          "key": "D",
+          "text": "报文段"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "五层原理体系结构中，各层 PDU 自下而上为：比特（物理层）、帧（数据链路层）、分组／数据报（网络层）、报文段（运输层）、报文（应用层）。"
+    },
+    {
+      "id": "net-obj-0026",
+      "sourceId": "q-0612",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "路由器工作于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "物理层"
+        },
+        {
+          "key": "B",
+          "text": "数据链路层"
+        },
+        {
+          "key": "C",
+          "text": "网络层"
+        },
+        {
+          "key": "D",
+          "text": "应用层"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "路由器工作在网络层，根据分组首部中的目的 IP 地址查找转发表进行转发（教材 1.7.3、4.x）。"
+    },
+    {
+      "id": "net-obj-0027",
+      "sourceId": "q-0613",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "应用层的协议数据单元通常称为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "帧"
+        },
+        {
+          "key": "B",
+          "text": "分组"
+        },
+        {
+          "key": "C",
+          "text": "报文段"
+        },
+        {
+          "key": "D",
+          "text": "报文"
+        }
+      ],
+      "answer": "D",
+      "answerText": "D。",
+      "analysis": "应用层的数据单元通常称为报文；运输层为报文段，网络层为分组（数据报），数据链路层为帧，物理层为比特。"
+    },
+    {
+      "id": "net-obj-0028",
+      "sourceId": "q-0614",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在 OSI 参考模型中，负责数据表示、加密和压缩的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "会话层"
+        },
+        {
+          "key": "B",
+          "text": "表示层"
+        },
+        {
+          "key": "C",
+          "text": "应用层"
+        },
+        {
+          "key": "D",
+          "text": "运输层"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "OSI 表示层负责数据表示、加密、压缩等与数据表示有关的功能；会话层负责建立、管理和终止会话（教材 1.7.3）。"
+    },
+    {
+      "id": "net-obj-0029",
+      "sourceId": "q-0615",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在客户／服务器方式中，服务器是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "服务请求方，被动等待"
+        },
+        {
+          "key": "B",
+          "text": "服务提供方，被动等待并响应请求"
+        },
+        {
+          "key": "C",
+          "text": "与客户完全对等的节点"
+        },
+        {
+          "key": "D",
+          "text": "只负责数据转发的路由器"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "客户／服务器方式中，客户是服务请求方，主动发起请求；服务器是服务提供方，被动等待并响应请求（教材 1.3.1，印刷页 10）。"
+    },
+    {
+      "id": "net-obj-0030",
+      "sourceId": "q-0616",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于 OSI 参考模型层次的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "会话层"
+        },
+        {
+          "key": "B",
+          "text": "表示层"
+        },
+        {
+          "key": "C",
+          "text": "运输层"
+        },
+        {
+          "key": "D",
+          "text": "网络接口层"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "OSI 七层为物理层、数据链路层、网络层、运输层、会话层、表示层、应用层。D 网络接口层属于 TCP/IP 体系结构，不是 OSI 的层次。"
+    },
+    {
+      "id": "net-obj-0031",
+      "sourceId": "q-0617",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于 TCP/IP 体系结构层次的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "网际层"
+        },
+        {
+          "key": "B",
+          "text": "运输层"
+        },
+        {
+          "key": "C",
+          "text": "应用层"
+        },
+        {
+          "key": "D",
+          "text": "会话层"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "TCP/IP 四层为网络接口层、网际层、运输层、应用层。D 会话层属于 OSI 参考模型，TCP/IP 中没有独立的会话层（教材 1.7.5）。"
+    },
+    {
+      "id": "net-obj-0032",
+      "sourceId": "q-0618",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "关于封装与解封装，下列说法正确的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "发送时每一层都在数据前面加上本层首部"
+        },
+        {
+          "key": "B",
+          "text": "接收端逐层剥去首部并向上交付"
+        },
+        {
+          "key": "C",
+          "text": "物理层传输的是比特流"
+        },
+        {
+          "key": "D",
+          "text": "封装只发生在运输层"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "A、B 正确：发送时逐层加首部封装，接收时逐层剥去首部解封装；C 正确：物理层传输的是比特流；D 错误：封装发生在每一层，不只是运输层，例如数据链路层加帧首部和帧尾部、网络层加 IP 首部。"
+    },
+    {
+      "id": "net-obj-0033",
+      "sourceId": "q-0619",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "网络协议由语法、语义和同步三个要素组成。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "网络协议的三要素是语法、语义和同步（时序），三者缺一不可（教材 1.7.2，印刷页 28—29）。"
+    },
+    {
+      "id": "net-obj-0034",
+      "sourceId": "q-0620",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "OSI 参考模型分为 7 层，TCP/IP 体系结构分为 4 层，五层体系结构是在两者基础上形成的教学模型。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "OSI 参考模型分 7 层，TCP/IP 体系结构分 4 层；五层原理体系结构综合二者优点，是教学模型（教材 1.7.3、1.7.5）。"
+    },
+    {
+      "id": "net-obj-0035",
+      "sourceId": "q-0621",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "服务是不同层对等实体之间通信的规则，协议是下层向上层提供的功能。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "服务是下层向上层提供的功能，协议是同层对等实体之间进行通信的规则。",
+      "answerText": "×。改正：服务是下层向上层提供的功能，协议是同层对等实体之间进行通信的规则。",
+      "analysis": "服务是垂直方向（相邻层之间）的关系，协议是水平方向（同层实体之间）的关系；协议实现服务，上层使用下层提供的服务（教材 1.7.4，印刷页 34—35）。"
+    },
+    {
+      "id": "net-obj-0036",
+      "sourceId": "q-0622",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "在 OSI 参考模型中，网络层负责实现端到端的可靠传输。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "在 OSI 参考模型中，运输层负责端到端的可靠传输，网络层负责路由选择和分组转发。",
+      "answerText": "×。改正：在 OSI 参考模型中，运输层负责端到端的可靠传输，网络层负责路由选择和分组转发。",
+      "analysis": "教材 1.7.3 指出运输层向两台主机中进程之间的通信提供通用的数据传输服务；网络层负责把分组从源主机送到目的主机，主要提供主机到主机的通信。"
+    },
+    {
+      "id": "net-obj-0037",
+      "sourceId": "q-0623",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "数据链路层的协议数据单元是报文段。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "数据链路层的协议数据单元是帧，运输层的协议数据单元才是报文段。",
+      "answerText": "×。改正：数据链路层的协议数据单元是帧，运输层的协议数据单元才是报文段。",
+      "analysis": "各层 PDU 为：物理层比特、数据链路层帧、网络层分组、运输层报文段、应用层报文。"
+    },
+    {
+      "id": "net-obj-0038",
+      "sourceId": "q-0624",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第02章-协议与体系结构",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "客户／服务器方式中，客户主动发起请求，服务器被动等待并响应请求。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "客户／服务器方式中客户主动请求服务，服务器被动等待并响应请求，二者角色明确（教材 1.3.1，印刷页 10）。"
+    },
+    {
+      "id": "net-obj-0039",
+      "sourceId": "q-0634",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "物理层传输的数据单位是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "比特"
+        },
+        {
+          "key": "B",
+          "text": "帧"
+        },
+        {
+          "key": "C",
+          "text": "分组"
+        },
+        {
+          "key": "D",
+          "text": "报文"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "物理层考虑的是在连接各种计算机的传输媒体上传输数据比特流，其传输单位是比特（教材 2.1，印刷页 42）。帧、分组、报文分别属于数据链路层、网络层和应用层。"
+    },
+    {
+      "id": "net-obj-0040",
+      "sourceId": "q-0635",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在数字通信中，代表不同离散数值的基本波形称为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "码元"
+        },
+        {
+          "key": "B",
+          "text": "信道"
+        },
+        {
+          "key": "C",
+          "text": "噪声"
+        },
+        {
+          "key": "D",
+          "text": "频谱"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "在使用时间域波形表示数字信号时，代表不同离散数值的基本波形称为码元；使用二进制编码时只有两种码元，分别代表 0 和 1（教材 2.2.2，印刷页 44—45）。"
+    },
+    {
+      "id": "net-obj-0041",
+      "sourceId": "q-0636",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "码元传输速率的单位是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "bit/s"
+        },
+        {
+          "key": "B",
+          "text": "Baud"
+        },
+        {
+          "key": "C",
+          "text": "Hz"
+        },
+        {
+          "key": "D",
+          "text": "字节/秒"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "码元传输速率又称波特率，单位是 Baud（码元/秒），表示每秒传输多少个码元（教材 2.2.2，印刷页 45）。bit/s 是比特率单位，Hz 是频率单位。"
+    },
+    {
+      "id": "net-obj-0042",
+      "sourceId": "q-0637",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "某信道采用 16 种不同的码元传输数据，则每个码元携带的信息量为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 bit"
+        },
+        {
+          "key": "B",
+          "text": "3 bit"
+        },
+        {
+          "key": "C",
+          "text": "4 bit"
+        },
+        {
+          "key": "D",
+          "text": "16 bit"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "每个码元携带的信息量 =log2 V，V 为码元种类数。16 种码元时 log2 16=4 bit（教材 2.2.2）。"
+    },
+    {
+      "id": "net-obj-0043",
+      "sourceId": "q-0638",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "带宽为 4 kHz 的理想低通信道，其最高码元传输速率为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "2000 Baud"
+        },
+        {
+          "key": "B",
+          "text": "4000 Baud"
+        },
+        {
+          "key": "C",
+          "text": "8000 Baud"
+        },
+        {
+          "key": "D",
+          "text": "16000 Baud"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "奈氏准则：理想低通信道的最高码元传输速率为 2W Baud，W=4 kHz 时为 2×4000=8000 Baud（教材 2.2.3，印刷页 46）。"
+    },
+    {
+      "id": "net-obj-0044",
+      "sourceId": "q-0639",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "香农公式的表达式是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "C=Wlog 2 (1+S/N)"
+        },
+        {
+          "key": "B",
+          "text": "C=2Wlog 2 V"
+        },
+        {
+          "key": "C",
+          "text": "C=Wlog 10 (1+S/N)"
+        },
+        {
+          "key": "D",
+          "text": "C=2W"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "香农公式为 C=Wlog2(1+S/N)，其中 W 为信道带宽，S/N 为信噪比（教材 2.2.3，印刷页 47）。B 是奈氏准则的变形，C 底数错误，D 与公式无关。"
+    },
+    {
+      "id": "net-obj-0045",
+      "sourceId": "q-0640",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "PCM 编码的三个步骤依次是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "采样、量化、编码"
+        },
+        {
+          "key": "B",
+          "text": "编码、量化、采样"
+        },
+        {
+          "key": "C",
+          "text": "调制、解调、编码"
+        },
+        {
+          "key": "D",
+          "text": "复用、交换、传输"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "PCM 包括采样、量化、编码三个步骤：先按采样定理对模拟信号采样，再把采样值量化为有限个等级，最后用二进制编码表示（教材 2.5 及通信原理通用内容）。"
+    },
+    {
+      "id": "net-obj-0046",
+      "sourceId": "q-0641",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "根据采样定理，采样频率应不低于信号最高频率的（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 倍"
+        },
+        {
+          "key": "B",
+          "text": "2 倍"
+        },
+        {
+          "key": "C",
+          "text": "4 倍"
+        },
+        {
+          "key": "D",
+          "text": "8 倍"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "根据奈奎斯特采样定理，采样频率应不低于信号最高频率的 2 倍，才能无失真地恢复原信号（教材 2.5；通用教材）。"
+    },
+    {
+      "id": "net-obj-0047",
+      "sourceId": "q-0642",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "按频率划分信道，使各用户在相同时间占用不同频带的复用技术是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "FDM"
+        },
+        {
+          "key": "B",
+          "text": "TDM"
+        },
+        {
+          "key": "C",
+          "text": "STDM"
+        },
+        {
+          "key": "D",
+          "text": "CDMA"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "FDM（频分复用）按频率划分信道，所有用户在同样的时间占用不同的频带；TDM 按时间划分；STDM 按需分配时隙；CDMA 用正交码区分用户（教材 2.4.1，印刷页 56—59）。"
+    },
+    {
+      "id": "net-obj-0048",
+      "sourceId": "q-0643",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列不属于光纤传输特点的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "传输带宽大"
+        },
+        {
+          "key": "B",
+          "text": "抗电磁干扰能力强"
+        },
+        {
+          "key": "C",
+          "text": "传输的是电信号"
+        },
+        {
+          "key": "D",
+          "text": "保密性好、传输损耗小"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "光纤传输的是光信号而不是电信号，具有传输带宽大、抗电磁干扰、保密性好、损耗小等优点；C 说“传输的是电信号”错误（教材 2.3.1，印刷页 48—52）。"
+    },
+    {
+      "id": "net-obj-0049",
+      "sourceId": "q-0644",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "数据通信系统模型包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "源点"
+        },
+        {
+          "key": "B",
+          "text": "发送器"
+        },
+        {
+          "key": "C",
+          "text": "接收器"
+        },
+        {
+          "key": "D",
+          "text": "路由器"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "数据通信系统模型由源系统（源点、发送器）、传输系统和目的系统（接收器、终点）组成；路由器是网络层的分组交换设备，不属于该模型的基本组成部分（教材 2.2.1，印刷页 43）。"
+    },
+    {
+      "id": "net-obj-0050",
+      "sourceId": "q-0645",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于带通调制方法的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "ASK（调幅）"
+        },
+        {
+          "key": "B",
+          "text": "FSK（调频）"
+        },
+        {
+          "key": "C",
+          "text": "PSK（调相）"
+        },
+        {
+          "key": "D",
+          "text": "PCM（脉码调制）"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "最基本的带通调制方法有调幅（ASK）、调频（FSK）、调相（PSK），以及正交振幅调制（QAM）；PCM 属于把模拟信号数字化的编码方法，不是带通调制（教材 2.2.2，印刷页 45—46）。"
+    },
+    {
+      "id": "net-obj-0051",
+      "sourceId": "q-0646",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于信道复用技术的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "FDM"
+        },
+        {
+          "key": "B",
+          "text": "TDM"
+        },
+        {
+          "key": "C",
+          "text": "WDM"
+        },
+        {
+          "key": "D",
+          "text": "CSMA/CD"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "信道复用技术包括频分复用 FDM、时分复用 TDM、统计时分复用 STDM、波分复用 WDM、码分复用 CDMA 等；CSMA/CD 是媒体访问控制协议，不属于信道复用（教材 2.4，印刷页 56—63）。"
+    },
+    {
+      "id": "net-obj-0052",
+      "sourceId": "q-0647",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "波特率总是等于比特率。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "只有二进制码元时波特率与比特率数值相等；一般情况下比特率 = 波特率 ×log2 V（V 为码元种类数）。",
+      "answerText": "×。改正：只有二进制码元时波特率与比特率数值相等；一般情况下比特率 = 波特率 ×log 2 V （ V 为码元种类数）。",
+      "analysis": "码元传输速率（波特率）与信息传输速率（比特率）概念不同，一个码元可以携带多个比特，因此二者不一定相等（教材 2.2.2，印刷页 45）。"
+    },
+    {
+      "id": "net-obj-0053",
+      "sourceId": "q-0648",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "奈氏准则给出了理想低通信道中码元传输速率的上限，超过此上限会出现严重的码间串扰。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "奈氏准则指出，在带宽为 W 的理想低通信道中，最高码元传输速率为 2W Baud；超过此上限会出现严重码间串扰，使接收端无法正确判决（教材 2.2.3，印刷页 46）。"
+    },
+    {
+      "id": "net-obj-0054",
+      "sourceId": "q-0649",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "香农公式表明，信道的带宽越宽、信噪比越大，信息的极限传输速率就越高。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "香农公式 C=Wlog2(1+S/N) 表明，信道的带宽或信噪比越大，信息的极限传输速率越高（教材 2.2.3，印刷页 47）。"
+    },
+    {
+      "id": "net-obj-0055",
+      "sourceId": "q-0650",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "采样频率必须不低于信号最高频率的 2 倍，才能无失真地恢复原来的模拟信号。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "采样定理要求采样频率不低于信号最高频率的 2 倍，否则会发生频谱混叠，无法无失真恢复原模拟信号（教材 2.5；通用教材）。"
+    },
+    {
+      "id": "net-obj-0056",
+      "sourceId": "q-0651",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "光纤传输的是电信号，因此容易受到电磁干扰。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "光纤传输的是光信号，因此抗电磁干扰能力强，不易受外界电磁干扰。",
+      "answerText": "×。改正：光纤传输的是光信号，因此抗电磁干扰能力强，不易受外界电磁干扰。",
+      "analysis": "光纤利用光的全反射原理传输光信号，具有抗电磁干扰、保密性好等优点（教材 2.3.1）。"
+    },
+    {
+      "id": "net-obj-0057",
+      "sourceId": "q-0652",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第03章-物理层",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "统计时分复用为每个用户分配固定的时间片，不管用户是否有数据发送。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "统计时分复用按需动态分配时间片，用户有数据时才占用时隙，因此线路利用率比固定时隙的时分复用高。",
+      "answerText": "×。改正：统计时分复用按需动态分配时间片，用户有数据时才占用时隙，因此线路利用率比固定时隙的时分复用高。",
+      "analysis": "固定时隙的 TDM 在用户无数据时隙会浪费；STDM 按需分配，可提高线路利用率（教材 2.4.1）。"
+    },
+    {
+      "id": "net-obj-0058",
+      "sourceId": "q-0658",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "数据链路层传输的数据单位是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "比特"
+        },
+        {
+          "key": "B",
+          "text": "帧"
+        },
+        {
+          "key": "C",
+          "text": "分组"
+        },
+        {
+          "key": "D",
+          "text": "报文"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "数据链路层把网络层交下来的分组封装成帧，以帧为单位传输，其 PDU 是帧（教材 3.1.1，印刷页 72）。比特属于物理层，分组属于网络层，报文属于应用层。"
+    },
+    {
+      "id": "net-obj-0059",
+      "sourceId": "q-0659",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "数据链路层的三个基本问题是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "封装成帧、透明传输、差错检测"
+        },
+        {
+          "key": "B",
+          "text": "路由选择、拥塞控制、流量控制"
+        },
+        {
+          "key": "C",
+          "text": "调制、解调、复用"
+        },
+        {
+          "key": "D",
+          "text": "编号、确认、重传"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "数据链路层的三个基本问题是封装成帧、透明传输和差错检测（教材 3.1.2，印刷页 73—77）。B 属于网络层和运输层功能，C 属于物理层，D 是可靠传输协议的内容。"
+    },
+    {
+      "id": "net-obj-0060",
+      "sourceId": "q-0660",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "PPP 帧的标志字段值为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "0x7E"
+        },
+        {
+          "key": "B",
+          "text": "0x7D"
+        },
+        {
+          "key": "C",
+          "text": "0xFF"
+        },
+        {
+          "key": "D",
+          "text": "0x03"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "PPP 帧以标志字段 0x7E（01111110）作为帧的定界符（教材 3.2.2，印刷页 80—82）。0x7D 是转义符，0xFF 和 0x03 是地址字段和控制字段的固定值。"
+    },
+    {
+      "id": "net-obj-0061",
+      "sourceId": "q-0661",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "PPP 使用异步传输时，字节填充所用的转义符是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "0x7E"
+        },
+        {
+          "key": "B",
+          "text": "0x7D"
+        },
+        {
+          "key": "C",
+          "text": "0x5E"
+        },
+        {
+          "key": "D",
+          "text": "0x03"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "PPP 使用异步传输时采用字节填充，把转义符定义为 0x7D：数据中的 0x7E 变为 0x7D 0x5E，0x7D 变为 0x7D 0x5D（教材 3.1.2，印刷页 73—75）。"
+    },
+    {
+      "id": "net-obj-0062",
+      "sourceId": "q-0662",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "零比特填充的规则是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "每出现 5 个连续 1 后填入 1 个 0"
+        },
+        {
+          "key": "B",
+          "text": "每出现 5 个连续 0 后填入 1 个 1"
+        },
+        {
+          "key": "C",
+          "text": "每出现 6 个连续 1 后填入 1 个 0"
+        },
+        {
+          "key": "D",
+          "text": "每出现 4 个连续 1 后填入 1 个 1"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "零比特填充的规则是：发送端扫描信息字段，只要发现 5 个连续 1，就立即填入 1 个 0，从而保证信息字段中不会出现 6 个连续 1（与标志 01111110 区分）；接收端每发现 5 个连续 1 就把其后的 0 删除（教材 3.1.2，印刷页 75）。"
+    },
+    {
+      "id": "net-obj-0063",
+      "sourceId": "q-0663",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "CRC 检验采用（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "模 2 除法"
+        },
+        {
+          "key": "B",
+          "text": "普通十进制除法"
+        },
+        {
+          "key": "C",
+          "text": "加法求和"
+        },
+        {
+          "key": "D",
+          "text": "哈希运算"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "CRC 采用模 2 除法：把数据乘以 xn（末尾补 n 个 0）后除以生成多项式，所得余数即为帧检验序列 FCS（教材 3.1.2，印刷页 75—77）。"
+    },
+    {
+      "id": "net-obj-0064",
+      "sourceId": "q-0664",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "帧检验序列 FCS 的作用是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "差错检测"
+        },
+        {
+          "key": "B",
+          "text": "差错纠正"
+        },
+        {
+          "key": "C",
+          "text": "流量控制"
+        },
+        {
+          "key": "D",
+          "text": "路由选择"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "FCS 用于差错检测：接收端用同样的生成多项式去除收到的帧，若余数为 0 则认为传输无差错（并非绝对可靠，但漏检概率极低）。FCS 本身不能纠正差错，纠错要靠重传（教材 3.1.2）。"
+    },
+    {
+      "id": "net-obj-0065",
+      "sourceId": "q-0665",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "停止等待协议中，帧的序号只需 1 位，其原因是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "只需要区分新帧和重传帧"
+        },
+        {
+          "key": "B",
+          "text": "为了提高发送速率"
+        },
+        {
+          "key": "C",
+          "text": "1 位序号可以表示任意多个帧"
+        },
+        {
+          "key": "D",
+          "text": "为了节省帧的长度，与重传无关"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "停止等待协议中发送方每发一帧就等待确认，接收方只需区分“新帧”和“重传帧”，因此 1 位序号（0 和 1 交替）即可；这与提高速率无关（教材第 8 版未展开，按通用教材补充）。"
+    },
+    {
+      "id": "net-obj-0066",
+      "sourceId": "q-0666",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "回退 N 帧协议中，接收窗口的大小为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "发送窗口的一半"
+        },
+        {
+          "key": "D",
+          "text": "与发送窗口相同"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "回退 N 帧（连续 ARQ）的接收窗口为 1：接收方按序接收，某帧出错后丢弃该帧及其后所有帧，发送方从出错帧开始重传（教材第 8 版未展开，按通用教材补充）。"
+    },
+    {
+      "id": "net-obj-0067",
+      "sourceId": "q-0667",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "PPP 协议的三个组成部分是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "封装成帧、LCP、NCP"
+        },
+        {
+          "key": "B",
+          "text": "封装成帧、CRC、重传"
+        },
+        {
+          "key": "C",
+          "text": "IP、TCP、UDP"
+        },
+        {
+          "key": "D",
+          "text": "物理层、网络层、应用层"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "PPP 协议由三部分组成：一个将 IP 数据报封装到串行链路的方法（封装成帧）、链路控制协议 LCP、网络控制协议 NCP（教材 3.2.1，印刷页 78—79）。"
+    },
+    {
+      "id": "net-obj-0068",
+      "sourceId": "q-0668",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "数据链路层的三个基本问题包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "封装成帧"
+        },
+        {
+          "key": "B",
+          "text": "透明传输"
+        },
+        {
+          "key": "C",
+          "text": "差错检测"
+        },
+        {
+          "key": "D",
+          "text": "路由选择"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "数据链路层的三个基本问题是封装成帧、透明传输和差错检测（教材 3.1.2）。D 路由选择属于网络层功能。"
+    },
+    {
+      "id": "net-obj-0069",
+      "sourceId": "q-0669",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "PPP 协议的组成部分包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "封装成帧"
+        },
+        {
+          "key": "B",
+          "text": "链路控制协议 LCP"
+        },
+        {
+          "key": "C",
+          "text": "网络控制协议 NCP"
+        },
+        {
+          "key": "D",
+          "text": "路由选择协议 RIP"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "PPP 的组成部分为封装成帧、LCP 和 NCP（教材 3.2.1）。D 路由选择协议 RIP 是网络层协议，不属于 PPP 的组成部分。"
+    },
+    {
+      "id": "net-obj-0070",
+      "sourceId": "q-0670",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "关于 CRC 循环冗余检验，下列说法正确的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "收发双方必须使用相同的生成多项式"
+        },
+        {
+          "key": "B",
+          "text": "计算过程使用模 2 除法"
+        },
+        {
+          "key": "C",
+          "text": "可以检测出多位比特差错"
+        },
+        {
+          "key": "D",
+          "text": "可以自动纠正所有差错"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "A 正确：收发双方必须使用相同的生成多项式；B 正确：CRC 计算采用模 2 除法；C 正确：CRC 可以检测出多位比特差错；D 错误：CRC 只能检错，不能自动纠正差错，纠错需依靠重传（教材 3.1.2）。"
+    },
+    {
+      "id": "net-obj-0071",
+      "sourceId": "q-0671",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "链路就是数据链路，二者没有区别。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "链路是一段无源的点到点物理线路段，数据链路则是链路加上实现通信协议的硬件和软件。",
+      "answerText": "×。改正：链路是一段无源的点到点物理线路段，数据链路则是链路加上实现通信协议的硬件和软件。",
+      "analysis": "教材 3.1.1（印刷页 72）区分了链路与数据链路：链路只提供物理传输通路，数据链路还要有协议软硬件来保证帧的正确传输。"
+    },
+    {
+      "id": "net-obj-0072",
+      "sourceId": "q-0672",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "透明传输是指无论数据部分出现什么比特组合，都能按原样正确传输，不会与帧定界符混淆。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "透明传输是指无论数据部分出现什么比特组合，都能按原样正确传输，不会与帧定界符混淆；PPP 用字节填充或零比特填充实现透明传输（教材 3.1.2，印刷页 73—75）。"
+    },
+    {
+      "id": "net-obj-0073",
+      "sourceId": "q-0673",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "CRC 循环冗余检验既能检错，又能自动纠正所有差错。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "CRC 循环冗余检验只能检测出差错，不能自动纠正差错，出错后通常依靠重传恢复。",
+      "answerText": "×。改正：CRC 循环冗余检验只能检测出差错，不能自动纠正差错，出错后通常依靠重传恢复。",
+      "analysis": "CRC 的漏检概率很低，但接收端只能判断“收到的帧是否有错”，不能定位并纠正错误比特（教材 3.1.2，印刷页 75—77）。"
+    },
+    {
+      "id": "net-obj-0074",
+      "sourceId": "q-0674",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "停止等待协议中，发送方每发送一个帧就等待确认，超时未收到确认则重传该帧。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "停止等待协议中发送方每发送一个帧就停止发送并等待确认，超时未收到确认就重传该帧（教材第 8 版未展开，按通用教材补充）。"
+    },
+    {
+      "id": "net-obj-0075",
+      "sourceId": "q-0675",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "回退 N 帧协议的接收窗口大于 1。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "回退 N 帧协议的接收窗口为 1，选择重传 ARQ 的接收窗口才大于 1。",
+      "answerText": "×。改正：回退 N 帧协议的接收窗口为 1，选择重传 ARQ 的接收窗口才大于 1。",
+      "analysis": "回退 N 帧按序接收，接收方只期待当前序号；某帧出错后，该帧及其后的帧都要重传（通用教材）。"
+    },
+    {
+      "id": "net-obj-0076",
+      "sourceId": "q-0676",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第04章-数据链路层",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "PPP 异步传输用字节填充，同步传输用零比特填充。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "PPP 在异步传输时使用字节填充，在同步传输（如 SONET/SDH）时使用零比特填充，两者都能实现透明传输（教材 3.1.2、3.2.2）。"
+    },
+    {
+      "id": "net-obj-0077",
+      "sourceId": "q-0682",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "IEEE 802.3 标准对应的网络是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "以太网"
+        },
+        {
+          "key": "B",
+          "text": "无线局域网"
+        },
+        {
+          "key": "C",
+          "text": "令牌环网"
+        },
+        {
+          "key": "D",
+          "text": "城域网"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "IEEE 802.3 是以太网标准；802.11 是无线局域网标准；802.15 是无线个人区域网标准；802.16 是城域网标准（教材 3.3.1，印刷页 84—88）。"
+    },
+    {
+      "id": "net-obj-0078",
+      "sourceId": "q-0683",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "CSMA/CD 协议的三个要点是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "多点接入、载波监听、碰撞检测"
+        },
+        {
+          "key": "B",
+          "text": "路由选择、流量控制、拥塞控制"
+        },
+        {
+          "key": "C",
+          "text": "采样、量化、编码"
+        },
+        {
+          "key": "D",
+          "text": "封装、透明传输、差错检测"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "CSMA/CD 的要点是多点接入、载波监听和碰撞检测，可概括为“先听后发、边发边听、冲突停止、随机重发”（教材 3.3.2，印刷页 85—92）。B 属于网络层／运输层，C 属于物理层，D 属于数据链路层的帧处理。"
+    },
+    {
+      "id": "net-obj-0079",
+      "sourceId": "q-0684",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "10 Mb/s 以太网的争用期是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "5.12 μ s"
+        },
+        {
+          "key": "B",
+          "text": "51.2 μ s"
+        },
+        {
+          "key": "C",
+          "text": "512 μ s"
+        },
+        {
+          "key": "D",
+          "text": "64 μ s"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "10 Mb/s 以太网的争用期取 51.2 μs，即 512 比特时间，它是端到端往返传播时延的 2 倍（教材 3.3.2，印刷页 90—91）。"
+    },
+    {
+      "id": "net-obj-0080",
+      "sourceId": "q-0685",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "10 Mb/s 以太网的最短帧长是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "32 B"
+        },
+        {
+          "key": "B",
+          "text": "64 B"
+        },
+        {
+          "key": "C",
+          "text": "512 B"
+        },
+        {
+          "key": "D",
+          "text": "1518 B"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "10 Mb/s 以太网的最短帧长是 64 B，即 512 bit；发送 512 bit 所需时间正好是争用期 51.2 μs（教材 3.3.2，印刷页 91）。"
+    },
+    {
+      "id": "net-obj-0081",
+      "sourceId": "q-0686",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "截断二进制指数退避算法中，第 i 次冲突后参数 k 的取值为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "k=i"
+        },
+        {
+          "key": "B",
+          "text": "k=min(i,10)"
+        },
+        {
+          "key": "C",
+          "text": "k=max(i,10)"
+        },
+        {
+          "key": "D",
+          "text": "k=10"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "截断二进制指数退避算法：第 i 次冲突后取 k=min(i,10)，从整数集合 0,1,…,2k-1 中随机取一个数 r，退避时间为 r 倍争用期（教材 3.3.2，印刷页 90）。"
+    },
+    {
+      "id": "net-obj-0082",
+      "sourceId": "q-0687",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "以太网 MAC 地址的长度是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 bit"
+        },
+        {
+          "key": "B",
+          "text": "16 bit"
+        },
+        {
+          "key": "C",
+          "text": "32 bit"
+        },
+        {
+          "key": "D",
+          "text": "48 bit"
+        }
+      ],
+      "answer": "D",
+      "answerText": "D。",
+      "analysis": "MAC 地址（硬件地址）长度为 48 bit，即 6 B，固化在网络适配器中（教材 3.3.5）。"
+    },
+    {
+      "id": "net-obj-0083",
+      "sourceId": "q-0688",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "交换机自学习建立 MAC 地址表时，依据的是帧的（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "源 MAC 地址"
+        },
+        {
+          "key": "B",
+          "text": "目的 MAC 地址"
+        },
+        {
+          "key": "C",
+          "text": "类型字段"
+        },
+        {
+          "key": "D",
+          "text": "FCS 字段"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "交换机每收到一个帧，就记录帧的源 MAC 地址与接收端口，据此建立／更新 MAC 地址表；转发时按目的 MAC 地址查表（教材 3.4.2）。B 目的地址用于转发查找，不是学习依据。"
+    },
+    {
+      "id": "net-obj-0084",
+      "sourceId": "q-0689",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "IEEE 802.11 无线局域网的 MAC 层使用的协议是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "CSMA/CD"
+        },
+        {
+          "key": "B",
+          "text": "CSMA/CA"
+        },
+        {
+          "key": "C",
+          "text": "PPP"
+        },
+        {
+          "key": "D",
+          "text": "HDLC"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "802.11 无线局域网的 MAC 层使用 CSMA/CA（载波监听多点接入／碰撞避免）协议（教材 9.1.3，印刷页 412）。"
+    },
+    {
+      "id": "net-obj-0085",
+      "sourceId": "q-0690",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "100BASE-T 中的“100”和“T”分别表示（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 Mb/s 和双绞线"
+        },
+        {
+          "key": "B",
+          "text": "100 m 和同轴电缆"
+        },
+        {
+          "key": "C",
+          "text": "100 Mb/s 和光纤"
+        },
+        {
+          "key": "D",
+          "text": "100 个站点和双绞线"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "100BASE-T 的含义：100 表示数据率 100 Mb/s，BASE 表示基带传输，T 表示双绞线（Twisted pair）（教材 3.5.1，印刷页 106）。"
+    },
+    {
+      "id": "net-obj-0086",
+      "sourceId": "q-0691",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "广域网中广泛使用的点对点数据链路层协议是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "PPP"
+        },
+        {
+          "key": "B",
+          "text": "HTTP"
+        },
+        {
+          "key": "C",
+          "text": "UDP"
+        },
+        {
+          "key": "D",
+          "text": "CSMA/CA"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "PPP 是广域网中广泛使用的点对点数据链路层协议，用于路由器之间、用户与 ISP 之间的链路（教材 3.2，印刷页 78—84）。HTTP、UDP 分别属于应用层和运输层，CSMA/CA 用于无线局域网。"
+    },
+    {
+      "id": "net-obj-0087",
+      "sourceId": "q-0692",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "以太网 MAC 帧中包括的字段有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "目的 MAC 地址"
+        },
+        {
+          "key": "B",
+          "text": "源 MAC 地址"
+        },
+        {
+          "key": "C",
+          "text": "类型字段"
+        },
+        {
+          "key": "D",
+          "text": "路由表"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "以太网 MAC 帧包括目的 MAC 地址、源 MAC 地址、类型字段、数据字段和 FCS；路由表是路由器转发分组时使用的，不是以太网帧的字段（教材 3.3.5）。"
+    },
+    {
+      "id": "net-obj-0088",
+      "sourceId": "q-0693",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "关于 CSMA/CD，下列说法正确的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "发送时边发送边检测冲突"
+        },
+        {
+          "key": "B",
+          "text": "检测到冲突后立即停止发送"
+        },
+        {
+          "key": "C",
+          "text": "冲突后按退避算法等待并重发"
+        },
+        {
+          "key": "D",
+          "text": "全双工方式下必须使用 CSMA/CD"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "A、B、C 都是 CSMA/CD 的正确描述；D 错误：全双工方式下发送和接收使用不同的信道，不会发生冲突，因此不使用 CSMA/CD（教材 3.3.2、3.5）。"
+    },
+    {
+      "id": "net-obj-0089",
+      "sourceId": "q-0694",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "关于无线局域网，下列说法正确的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "遵循 IEEE 802.11 标准"
+        },
+        {
+          "key": "B",
+          "text": "MAC 层使用 CSMA/CA 协议"
+        },
+        {
+          "key": "C",
+          "text": "可借助 RTS/CTS 机制缓解隐藏站问题"
+        },
+        {
+          "key": "D",
+          "text": "与有线以太网一样使用 CSMA/CD"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "A、B 正确：802.11 无线局域网使用 CSMA/CA；C 正确：可用 RTS/CTS 机制缓解隐藏站问题；D 错误：无线局域网不能像有线以太网那样边发送边检测冲突，因此不使用 CSMA/CD（教材 9.1.3，印刷页 412—418）。"
+    },
+    {
+      "id": "net-obj-0090",
+      "sourceId": "q-0695",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "10 Mb/s 以太网的争用期是 512 μ s。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "10 Mb/s 以太网的争用期是 51.2 μs（即 512 比特时间），不是 512 μs。",
+      "answerText": "×。改正：10 Mb/s 以太网的争用期是 51.2 μ s（即 512 比特时间），不是 512 μ s。",
+      "analysis": "争用期取端到端往返传播时延的 2 倍，10 Mb/s 以太网规定为 51.2 μs，对应发送 512 bit（64 B）的时间（教材 3.3.2，印刷页 90—91）。"
+    },
+    {
+      "id": "net-obj-0091",
+      "sourceId": "q-0696",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "以太网最短帧长 64 B，长度小于 64 B 的帧均是冲突而中止的无效帧。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "以太网最短帧长为 64 B；发送数据时若帧长不足 64 B 需填充。长度小于 64 B 的帧都是因冲突而异常中止的无效帧（教材 3.3.2，印刷页 91）。"
+    },
+    {
+      "id": "net-obj-0092",
+      "sourceId": "q-0697",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "交换机自学习 MAC 地址表时依据的是目的 MAC 地址。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "交换机自学习建立 MAC 地址表时，依据的是帧的源 MAC 地址和接收端口。",
+      "answerText": "×。改正：交换机自学习建立 MAC 地址表时，依据的是帧的源 MAC 地址和接收端口。",
+      "analysis": "交换机通过记录“源 MAC 地址—入端口”的对应关系建立地址表；按目的 MAC 地址查表转发。本题把学习依据与转发依据混淆了（教材 3.4.2）。"
+    },
+    {
+      "id": "net-obj-0093",
+      "sourceId": "q-0698",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "VLAN 可把一个物理局域网划为多个广播域，提高安全性。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "VLAN 通过逻辑划分把一个物理局域网分成多个广播域，可减少广播风暴、提高安全性和管理灵活性（教材 3.4.3，印刷页 104）。"
+    },
+    {
+      "id": "net-obj-0094",
+      "sourceId": "q-0699",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "全双工以太网仍然必须使用 CSMA/CD 协议。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "全双工以太网不再使用 CSMA/CD，因为收发使用不同信道，不会发生冲突。",
+      "answerText": "×。改正：全双工以太网不再使用 CSMA/CD，因为收发使用不同信道，不会发生冲突。",
+      "analysis": "CSMA/CD 只用于半双工共享信道；全双工方式下发送和接收可同时进行，无需进行冲突检测（教材 3.5）。"
+    },
+    {
+      "id": "net-obj-0095",
+      "sourceId": "q-0700",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第05章-局域网与广域网",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "802.11 无线局域网使用 CSMA/CA，是因为无线环境中难以像有线以太网那样边发送边检测冲突。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "无线环境中信号强度动态范围大、存在隐藏站问题，发送时无法有效检测是否发生冲突，因此 802.11 采用 CSMA/CA，通过预约信道、确认和退避来避免冲突（教材 9.1.3，印刷页 412—416）。"
+    },
+    {
+      "id": "net-obj-0096",
+      "sourceId": "q-0706",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "IPv4 数据报首部的固定部分长度是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 字节"
+        },
+        {
+          "key": "B",
+          "text": "20 字节"
+        },
+        {
+          "key": "C",
+          "text": "40 字节"
+        },
+        {
+          "key": "D",
+          "text": "60 字节"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "IPv4 数据报首部的前一部分长度固定，共 20 字节，是所有 IPv4 数据报必须具有的；首部长度字段最大可表示 60 字节（含可选字段）。A 8 字节是 UDP 首部长度；C 40 字节是 IPv6 基本首部长度；D 60 字节是 IPv4 首部含选项时的最大长度，不是固定部分。（教材 4.2.5，印刷页 136）"
+    },
+    {
+      "id": "net-obj-0097",
+      "sourceId": "q-0707",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "IP 数据报首部中“片偏移”字段的计量单位是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 字节"
+        },
+        {
+          "key": "B",
+          "text": "4 字节"
+        },
+        {
+          "key": "C",
+          "text": "8 字节"
+        },
+        {
+          "key": "D",
+          "text": "16 字节"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "片偏移指出某片数据在原数据报数据部分中的相对位置，以 8 字节为偏移单位，所以除最后一个分片外，各分片的数据长度必须是 8 字节的整数倍（教材 4.2.5，印刷页 137）。A 1 字节、B 4 字节、D 16 字节均不是片偏移的单位。"
+    },
+    {
+      "id": "net-obj-0098",
+      "sourceId": "q-0708",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列 IP 地址中属于私有地址的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "172.15.5.1"
+        },
+        {
+          "key": "B",
+          "text": "172.16.5.1"
+        },
+        {
+          "key": "C",
+          "text": "172.32.5.1"
+        },
+        {
+          "key": "D",
+          "text": "192.169.5.1"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "私有地址有三段：10.0.0.0/8、172.16.0.0/12（即 172.16.0.0—172.31.255.255）、192.168.0.0/16。172.16.5.1 落在 172.16.0.0/12 内，是私有地址；A 172.15.5.1 不在 172.16—172.31 范围；C 172.32.5.1 也不在；D 192.169.5.1 不属于 192.168.0.0/16。"
+    },
+    {
+      "id": "net-obj-0099",
+      "sourceId": "q-0709",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "C 类 IP 地址的默认子网掩码是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "255.0.0.0"
+        },
+        {
+          "key": "B",
+          "text": "255.255.0.0"
+        },
+        {
+          "key": "C",
+          "text": "255.255.255.0"
+        },
+        {
+          "key": "D",
+          "text": "255.255.255.255"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "C 类地址网络号占 3 个字节、主机号占 1 个字节，默认子网掩码为 255.255.255.0（/24）。A 255.0.0.0 是 A 类默认掩码；B 255.255.0.0 是 B 类默认掩码；D 255.255.255.255 是 /32 主机路由掩码。"
+    },
+    {
+      "id": "net-obj-0100",
+      "sourceId": "q-0710",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在同一局域网内，把 IP 地址解析为 MAC 地址的协议是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "ARP"
+        },
+        {
+          "key": "B",
+          "text": "ICMP"
+        },
+        {
+          "key": "C",
+          "text": "IGMP"
+        },
+        {
+          "key": "D",
+          "text": "BGP"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "ARP 在同一局域网内通过广播 ARP 请求、单播 ARP 响应，把 IP 地址解析为 MAC 地址（教材 4.2.4，印刷页 133）。B ICMP 用于差错报告与询问；C IGMP 用于多播组管理；D BGP 是自治系统之间的路由协议。"
+    },
+    {
+      "id": "net-obj-0101",
+      "sourceId": "q-0711",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "ICMP 报文封装在（ ）中传送。",
+      "options": [
+        {
+          "key": "A",
+          "text": "IP 数据报"
+        },
+        {
+          "key": "B",
+          "text": "UDP 用户数据报"
+        },
+        {
+          "key": "C",
+          "text": "TCP 报文段"
+        },
+        {
+          "key": "D",
+          "text": "以太网帧"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "ICMP 报文作为 IP 数据报的数据部分封装在 IP 数据报中传送（协议字段值为 1），因此 ICMP 虽属于网络层协议，但并不直接封装在以太网帧或运输层报文中（教材 4.4）。B UDP、C TCP 属于运输层；D 以太网帧是链路层封装单位。"
+    },
+    {
+      "id": "net-obj-0102",
+      "sourceId": "q-0712",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "RIP 协议允许的最大跳数是（ ），跳数为 16 时表示不可达。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "15"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "32"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "RIP 以跳数为度量，规定一条路径最多只能包含 15 个路由器，跳数等于 16 时即认为目的网络不可达（教材 4.6.2，印刷页 159）。A 8、C 16、D 32 都不是 RIP 的最大跳数。"
+    },
+    {
+      "id": "net-obj-0103",
+      "sourceId": "q-0713",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "OSPF 协议采用的路由算法是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "距离向量算法"
+        },
+        {
+          "key": "B",
+          "text": "链路状态算法"
+        },
+        {
+          "key": "C",
+          "text": "路径向量算法"
+        },
+        {
+          "key": "D",
+          "text": "随机路由算法"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "OSPF 属于链路状态路由协议：各路由器洪泛发送链路状态通告，使全网建立一致的链路状态数据库，再用 Dijkstra 算法计算最短路径树（教材 4.6.3，印刷页 164）。A 距离向量是 RIP 的算法；C 路径向量是 BGP 的算法；D 随机路由不是标准路由算法。"
+    },
+    {
+      "id": "net-obj-0104",
+      "sourceId": "q-0714",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "CIDR 记法 192.168.1.0/26 中，“/26”表示（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "主机号为 26 位"
+        },
+        {
+          "key": "B",
+          "text": "网络前缀为 26 位"
+        },
+        {
+          "key": "C",
+          "text": "子网数为 26"
+        },
+        {
+          "key": "D",
+          "text": "地址总数为 26"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "CIDR 斜线记法中，斜线后的数字表示网络前缀的位数，/26 表示前 26 位为网络前缀、后 6 位为主机号（教材 4.2.2，印刷页 126—127）。A 说反了；C 子网数不是由该数字直接给出；D 地址总数应为 232-26=26=64 个，不是 26 个。"
+    },
+    {
+      "id": "net-obj-0105",
+      "sourceId": "q-0715",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "IPv6 地址的长度是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "32 位"
+        },
+        {
+          "key": "B",
+          "text": "64 位"
+        },
+        {
+          "key": "C",
+          "text": "128 位"
+        },
+        {
+          "key": "D",
+          "text": "256 位"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "IPv6 地址长度为 128 位，比 IPv4 的 32 位地址空间大得多（教材 4.5，印刷页 150）。A 32 位是 IPv4；B 64 位常见于 MAC 地址或 IPv6 接口标识；D 256 位不是 IPv6 地址长度。"
+    },
+    {
+      "id": "net-obj-0106",
+      "sourceId": "q-0716",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于 IP 数据报首部固定部分字段的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "版本"
+        },
+        {
+          "key": "B",
+          "text": "总长度"
+        },
+        {
+          "key": "C",
+          "text": "生存时间"
+        },
+        {
+          "key": "D",
+          "text": "目的端口"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "IP 数据报首部固定部分包括版本、首部长度、区分服务、总长度、标识、标志、片偏移、生存时间、协议、首部检验和、源地址、目的地址等字段。D 错误：“目的端口”属于运输层（TCP／UDP）首部字段，不在 IP 首部中。"
+    },
+    {
+      "id": "net-obj-0107",
+      "sourceId": "q-0717",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于私有地址的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "10.1.2.3"
+        },
+        {
+          "key": "B",
+          "text": "172.16.0.1"
+        },
+        {
+          "key": "C",
+          "text": "192.168.1.1"
+        },
+        {
+          "key": "D",
+          "text": "172.32.0.1"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "私有地址范围为 10.0.0.0/8、172.16.0.0/12、192.168.0.0/16。A 10.1.2.3 在 10.0.0.0/8 内；B 172.16.0.1 在 172.16.0.0/12 内；C 192.168.1.1 在 192.168.0.0/16 内；D 172.32.0.1 已超出 172.31.255.255，不是私有地址。"
+    },
+    {
+      "id": "net-obj-0108",
+      "sourceId": "q-0718",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于路由选择协议的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "RIP"
+        },
+        {
+          "key": "B",
+          "text": "OSPF"
+        },
+        {
+          "key": "C",
+          "text": "BGP"
+        },
+        {
+          "key": "D",
+          "text": "ARP"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "RIP、OSPF 是内部网关协议，BGP 是外部网关协议，三者都属于路由选择协议。D 错误：ARP 是地址解析协议，负责把 IP 地址解析为 MAC 地址，不参与路由选择。"
+    },
+    {
+      "id": "net-obj-0109",
+      "sourceId": "q-0719",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "IP 协议提供面向连接的可靠传输服务。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "IP 协议提供的是无连接的、尽最大努力交付的服务，不保证可靠交付、不保证按序到达，可靠性由上层协议（如 TCP）负责。",
+      "answerText": "×。改正：IP 协议提供的是无连接的、尽最大努力交付的服务，不保证可靠交付、不保证按序到达，可靠性由上层协议（如 TCP）负责。",
+      "analysis": "IP 只负责把数据报从源主机送到目的主机，途中可能丢失、重复、乱序；把“面向连接、可靠”安到 IP 上是常见错误。"
+    },
+    {
+      "id": "net-obj-0110",
+      "sourceId": "q-0720",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "划分子网后，子网掩码中 1 的个数比该类的默认掩码多。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "划分子网是从主机号中借位作子网号，子网掩码中网络号和子网号对应的位为 1，因此 1 的个数比该类的默认掩码多。例如 C 类 202.117.35.0/24 借 3 位后掩码为 /27。"
+    },
+    {
+      "id": "net-obj-0111",
+      "sourceId": "q-0721",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "CIDR 路由聚合要求被聚合的地址块连续，且起始地址按聚合块的大小对齐。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "路由聚合把若干连续的小地址块合并为一个较大的 CIDR 地址块，要求这些地址块连续且起始地址按聚合块大小对齐，否则聚合后的地址块会包含未分配的地址，造成路由错误。"
+    },
+    {
+      "id": "net-obj-0112",
+      "sourceId": "q-0722",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "片偏移字段以字节为单位。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "片偏移字段以 8 字节为单位，而不是以 1 字节为单位。",
+      "answerText": "×。改正：片偏移字段以 8 字节为单位，而不是以 1 字节为单位。",
+      "analysis": "片偏移占 13 位，表示分片数据在原数据报数据部分中的相对位置（以 8 字节为单位），因此非最后一片的数据长度应是 8 的整数倍。"
+    },
+    {
+      "id": "net-obj-0113",
+      "sourceId": "q-0723",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "RIP 收敛速度快，适合用于大型网络。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "RIP 收敛速度慢，且最大跳数只有 15，只适合小型网络；大型网络通常采用 OSPF 等链路状态协议。",
+      "answerText": "×。改正：RIP 收敛速度慢，且最大跳数只有 15，只适合小型网络；大型网络通常采用 OSPF 等链路状态协议。",
+      "analysis": "RIP 采用距离向量算法，依靠相邻路由器周期性交换整张路由表，网络变化时“好消息传得快、坏消息传得慢”，收敛慢。"
+    },
+    {
+      "id": "net-obj-0114",
+      "sourceId": "q-0724",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第06章-网络层",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "默认路由 0.0.0.0/0 的网络前缀长度为 0。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "默认路由 0.0.0.0/0 的斜线后数字为 0，表示网络前缀长度为 0，即掩码为 32 个 0，任何目的地址与它按位与的结果都是 0，故总能匹配；只有当其他表项都不匹配时才使用默认路由。"
+    },
+    {
+      "id": "net-obj-0115",
+      "sourceId": "q-0729",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "运输层用（ ）来标识主机中的应用进程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "IP 地址"
+        },
+        {
+          "key": "B",
+          "text": "MAC 地址"
+        },
+        {
+          "key": "C",
+          "text": "端口号"
+        },
+        {
+          "key": "D",
+          "text": "域名"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "运输层为应用进程之间提供端到端的逻辑通信，用 16 位端口号标识主机中的应用进程；IP 地址标识主机，MAC 地址标识网卡，域名是主机名字符串。IP 地址＋端口号构成套接字。（教材 5.1.1、5.1.3，印刷页 211、214）"
+    },
+    {
+      "id": "net-obj-0116",
+      "sourceId": "q-0730",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "UDP 用户数据报的首部长度是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 字节"
+        },
+        {
+          "key": "B",
+          "text": "8 字节"
+        },
+        {
+          "key": "C",
+          "text": "20 字节"
+        },
+        {
+          "key": "D",
+          "text": "40 字节"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "UDP 用户数据报首部只有 4 个字段：源端口、目的端口、长度、检验和，共 8 字节（教材 5.2.2，印刷页 217）。A 4 字节太小；C 20 字节是 TCP 首部固定部分；D 40 字节是 IPv6 基本首部。"
+    },
+    {
+      "id": "net-obj-0117",
+      "sourceId": "q-0731",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP 报文段首部的固定部分长度是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 字节"
+        },
+        {
+          "key": "B",
+          "text": "20 字节"
+        },
+        {
+          "key": "C",
+          "text": "40 字节"
+        },
+        {
+          "key": "D",
+          "text": "60 字节"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "TCP 报文段首部的前一部分是固定部分，共 20 字节；加上选项字段后最长可达 60 字节（教材 5.5，印刷页 225）。A 8 字节是 UDP 首部；C、D 分别是 IPv6 基本首部和 TCP 首部含选项的最大长度。"
+    },
+    {
+      "id": "net-obj-0118",
+      "sourceId": "q-0732",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列端口号中，属于熟知端口（系统端口）范围的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "80"
+        },
+        {
+          "key": "B",
+          "text": "1024"
+        },
+        {
+          "key": "C",
+          "text": "50000"
+        },
+        {
+          "key": "D",
+          "text": "65535"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "端口号 0—1023 为熟知端口（系统端口），1024—49151 为登记端口，49152—65535 为短暂端口。80 是 HTTP 的熟知端口；1024 属于登记端口；50000、65535 属于短暂端口（教材 5.1.3，印刷页 214）。"
+    },
+    {
+      "id": "net-obj-0119",
+      "sourceId": "q-0733",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP 三次握手中，服务器发送的第二个报文段的标志位是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "SYN=1，ACK=1"
+        },
+        {
+          "key": "B",
+          "text": "SYN=1，ACK=0"
+        },
+        {
+          "key": "C",
+          "text": "SYN=0，ACK=1"
+        },
+        {
+          "key": "D",
+          "text": "FIN=1，ACK=1"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "三次握手：第一次 A 发送 SYN=1、seq=x；第二次 B 发送 SYN=1、ACK=1、seq=y、ack=x+1；第三次 A 发送 ACK=1、seq=x+1、ack=y+1。因此第二个报文段 SYN 和 ACK 同时置 1（教材 5.9.1，印刷页 247）。"
+    },
+    {
+      "id": "net-obj-0120",
+      "sourceId": "q-0734",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP 连接释放时，主动关闭方发送最后一个 ACK 后进入（ ）状态，等待 2MSL。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CLOSE_WAIT"
+        },
+        {
+          "key": "B",
+          "text": "LAST_ACK"
+        },
+        {
+          "key": "C",
+          "text": "TIME_WAIT"
+        },
+        {
+          "key": "D",
+          "text": "FIN_WAIT_1"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "主动关闭方发送最后一个 ACK 后进入 TIME_WAIT 状态，等待 2MSL（最长报文段寿命的两倍）后才进入 CLOSED（教材 5.9.2，印刷页 248—249）。A CLOSE_WAIT 是被动关闭方收到 FIN 后的状态；B LAST_ACK 是被动关闭方最后确认的状态；D FIN_WAIT_1 是主动关闭方发送 FIN 后的状态。"
+    },
+    {
+      "id": "net-obj-0121",
+      "sourceId": "q-0735",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP 发送方的发送窗口大小等于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "max(rwnd,cwnd)"
+        },
+        {
+          "key": "B",
+          "text": "min(rwnd,cwnd)"
+        },
+        {
+          "key": "C",
+          "text": "rwnd+cwnd"
+        },
+        {
+          "key": "D",
+          "text": "rwnd"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "TCP 发送窗口取接收窗口与拥塞窗口中的较小者，即 W=min(rwnd,cwnd)：既不能超过接收方的缓冲能力（流量控制），也不能超过网络的承载能力（拥塞控制）。A 取大值会同时突破两个限制；C、D 只考虑一个因素。"
+    },
+    {
+      "id": "net-obj-0122",
+      "sourceId": "q-0736",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在 TCP 慢开始阶段，若未发生拥塞，拥塞窗口 cwnd 每个 RTT（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "加 1"
+        },
+        {
+          "key": "B",
+          "text": "加倍"
+        },
+        {
+          "key": "C",
+          "text": "减半"
+        },
+        {
+          "key": "D",
+          "text": "不变"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "慢开始阶段，每经过一个 RTT，cwnd 加倍（1、2、4、8……），呈指数增长；当 cwnd 达到慢开始门限 ssthresh 后转入拥塞避免，每 RTT 加 1（教材 5.8.2，印刷页 241—242）。"
+    },
+    {
+      "id": "net-obj-0123",
+      "sourceId": "q-0737",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP 快重传算法的触发条件是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "收到 3 个重复确认"
+        },
+        {
+          "key": "B",
+          "text": "超时计时器到期"
+        },
+        {
+          "key": "C",
+          "text": "收到 1 个重复确认"
+        },
+        {
+          "key": "D",
+          "text": "接收窗口变为 0"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "快重传要求接收方每收到一个失序报文段就立即发送重复确认；发送方一旦连续收到 3 个重复确认，就判定该报文段丢失并立即重传，而不必等超时计时器到期（教材 5.8.2）。B 超时触发的是超时重传，走慢开始；C 1 个重复确认不足以判定丢失；D 接收窗口为 0 触发零窗口探测。"
+    },
+    {
+      "id": "net-obj-0124",
+      "sourceId": "q-0738",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "TCP 报文段首部中的确认号字段表示（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "本报文段已发送的字节数"
+        },
+        {
+          "key": "B",
+          "text": "期望收到的下一个字节的序号"
+        },
+        {
+          "key": "C",
+          "text": "本报文段第一个字节的序号"
+        },
+        {
+          "key": "D",
+          "text": "接收窗口的字节数"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "确认号表示期望收到的下一个字节的序号：若确认号为 N，说明序号 N−1 及其之前的字节已全部正确收到。C 是序号的含义；A、D 都不是确认号的含义（教材 5.5）。"
+    },
+    {
+      "id": "net-obj-0125",
+      "sourceId": "q-0739",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "TCP 的主要特点包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "面向连接"
+        },
+        {
+          "key": "B",
+          "text": "可靠交付"
+        },
+        {
+          "key": "C",
+          "text": "面向字节流"
+        },
+        {
+          "key": "D",
+          "text": "无连接"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "TCP 是面向连接的、可靠的、面向字节流的传输协议，支持全双工通信。D 错误：无连接是 UDP 的特点，TCP 通信前必须先建立连接。"
+    },
+    {
+      "id": "net-obj-0126",
+      "sourceId": "q-0740",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "UDP 的主要特点包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "无连接"
+        },
+        {
+          "key": "B",
+          "text": "首部开销小"
+        },
+        {
+          "key": "C",
+          "text": "尽最大努力交付"
+        },
+        {
+          "key": "D",
+          "text": "提供可靠交付"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "UDP 无连接、尽最大努力交付、面向报文、首部仅 8 字节、开销小，并支持一对一、一对多、多对一和多对多通信。D 错误：UDP 不保证可靠交付，可靠性需由应用层负责。"
+    },
+    {
+      "id": "net-obj-0127",
+      "sourceId": "q-0741",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "TCP 拥塞控制使用的方法有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "慢开始"
+        },
+        {
+          "key": "B",
+          "text": "拥塞避免"
+        },
+        {
+          "key": "C",
+          "text": "快重传"
+        },
+        {
+          "key": "D",
+          "text": "流量控制"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "TCP 拥塞控制包括慢开始、拥塞避免、快重传、快恢复四种方法。D 错误：流量控制是接收方通过 rwnd 限制发送方速率，属于端到端的流量控制，不属于拥塞控制方法（二者常配合使用，但概念不同）。"
+    },
+    {
+      "id": "net-obj-0128",
+      "sourceId": "q-0742",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "TCP 首部固定部分为 20 字节，UDP 首部为 8 字节。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "TCP 首部固定部分 20 字节（最长 60 字节），UDP 首部 8 字节，这是两者开销差异的重要体现（教材 5.2.2、5.5）。"
+    },
+    {
+      "id": "net-obj-0129",
+      "sourceId": "q-0743",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "TCP 报文段的确认号为 500，表示接收方已经收到了 500 字节的数据。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "确认号为 500 表示期望收到的下一个字节的序号是 500，即序号 1—499 的字节已正确收到，而不是“已经收到了 500 字节”。",
+      "answerText": "×。改正：确认号为 500 表示期望收到的下一个字节的序号是 500，即序号 1—499 的字节已正确收到，而不是“已经收到了 500 字节”。",
+      "analysis": "确认号是“期望的下一个字节序号”，不是累计已收字节数；若初始序号为 1，收到 499 字节后确认号才是 500。"
+    },
+    {
+      "id": "net-obj-0130",
+      "sourceId": "q-0744",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "三次握手可以防止失效的连接请求报文段突然又传送到服务器而建立错误的连接。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "若客户端的一个失效 SYN 报文段滞留在网络中，延迟到达服务器，三次握手可使服务器通过第三次 ACK 确认客户端确实想建立连接，避免因失效请求而建立错误连接、浪费资源（教材 5.9.1）。"
+    },
+    {
+      "id": "net-obj-0131",
+      "sourceId": "q-0745",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "拥塞窗口 cwnd 越大越好，越大说明传输效率越高。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "拥塞窗口 cwnd 并非越大越好，它应与网络承载能力相适应；cwnd 过大会导致网络拥塞、丢包和时延增大，拥塞控制正是要把 cwnd 控制在合理范围。",
+      "answerText": "×。改正：拥塞窗口 cwnd 并非越大越好，它应与网络承载能力相适应；cwnd 过大会导致网络拥塞、丢包和时延增大，拥塞控制正是要把 cwnd 控制在合理范围。",
+      "analysis": "发送窗口取 min(rwnd,cwnd)，cwnd 只是上限之一；无限增大 cwnd 会加重网络负担。"
+    },
+    {
+      "id": "net-obj-0132",
+      "sourceId": "q-0746",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "流量控制是接收方通过通告接收窗口 rwnd 来限制发送方的发送速率。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "流量控制是端到端的：接收方根据自身缓冲区大小在首部窗口字段中通告 rwnd，发送方据此调整发送窗口，防止接收方缓冲区溢出（教材 5.7.1，印刷页 236）。"
+    },
+    {
+      "id": "net-obj-0133",
+      "sourceId": "q-0747",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第07章-运输层",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "TCP 连接释放需要四次挥手，这与 TCP 是全双工协议有关。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "TCP 是全双工协议，连接的两端各自独立发送数据。一方发送 FIN 仅表示自己不再发送数据，但仍可接收；另一方可能还有数据要发，因此 FIN 与 ACK 通常不能合并，需要四次挥手（教材 5.9.2）。"
+    },
+    {
+      "id": "net-obj-0134",
+      "sourceId": "q-0752",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "DNS 默认使用的传输层协议和端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "UDP 53"
+        },
+        {
+          "key": "B",
+          "text": "TCP 25"
+        },
+        {
+          "key": "C",
+          "text": "UDP 67"
+        },
+        {
+          "key": "D",
+          "text": "TCP 80"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "DNS 默认使用 UDP 的 53 端口，以减少查询开销；当响应报文较长或进行区域传送时也可使用 TCP 的 53 端口（教材 6.1.1，印刷页 261—262）。B 25 是 SMTP；C 67 是 DHCP 服务器端口；D 80 是 HTTP。"
+    },
+    {
+      "id": "net-obj-0135",
+      "sourceId": "q-0753",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "本地域名服务器向根域名服务器查询时，通常采用（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "递归查询"
+        },
+        {
+          "key": "B",
+          "text": "迭代查询"
+        },
+        {
+          "key": "C",
+          "text": "广播查询"
+        },
+        {
+          "key": "D",
+          "text": "反向查询"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "主机向本地域名服务器的查询一般采用递归查询；本地域名服务器向根域名服务器的查询通常采用迭代查询，即根服务器只告诉本地服务器下一步应找哪一台顶级域名服务器，由本地服务器继续查询（教材 6.1.3，印刷页 267）。A 递归查询用于主机与本地服务器之间；C 广播查询、D 反向查询不是本题所指的解析方式。"
+    },
+    {
+      "id": "net-obj-0136",
+      "sourceId": "q-0754",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "FTP 控制连接使用的服务器端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "20"
+        },
+        {
+          "key": "B",
+          "text": "21"
+        },
+        {
+          "key": "C",
+          "text": "25"
+        },
+        {
+          "key": "D",
+          "text": "80"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "FTP 服务器主进程打开熟知端口 21 等待客户连接，控制连接在整个会话期间保持打开（教材 6.2.2，印刷页 270）。A 20 是主动方式下服务器建立数据连接使用的端口；C 25 是 SMTP；D 80 是 HTTP。"
+    },
+    {
+      "id": "net-obj-0137",
+      "sourceId": "q-0755",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "FTP 主动方式下，服务器用于建立数据连接的熟知端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "20"
+        },
+        {
+          "key": "B",
+          "text": "21"
+        },
+        {
+          "key": "C",
+          "text": "22"
+        },
+        {
+          "key": "D",
+          "text": "23"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "FTP 主动方式下，客户告诉服务器自己用于数据连接的端口，服务器用自己传送数据的熟知端口 20 与客户的端口建立数据连接（教材 6.2.2，印刷页 270）。B 21 是控制连接端口；C 22 是 SSH；D 23 是 TELNET。"
+    },
+    {
+      "id": "net-obj-0138",
+      "sourceId": "q-0756",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "SMTP 使用的默认端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "21"
+        },
+        {
+          "key": "B",
+          "text": "25"
+        },
+        {
+          "key": "C",
+          "text": "80"
+        },
+        {
+          "key": "D",
+          "text": "110"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "SMTP 用于发送（推送）邮件，默认端口 25（教材 6.5.2，印刷页 296）。A 21 是 FTP 控制连接；C 80 是 HTTP；D 110 是 POP3。"
+    },
+    {
+      "id": "net-obj-0139",
+      "sourceId": "q-0757",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "POP3 使用的默认端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "25"
+        },
+        {
+          "key": "B",
+          "text": "53"
+        },
+        {
+          "key": "C",
+          "text": "110"
+        },
+        {
+          "key": "D",
+          "text": "143"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "POP3 用于从邮件服务器读取（拉取）邮件，默认端口 110（教材 6.5.4，印刷页 298）。A 25 是 SMTP；B 53 是 DNS；D 143 是 IMAP。"
+    },
+    {
+      "id": "net-obj-0140",
+      "sourceId": "q-0758",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "要使电子邮件能够传送二进制附件和中文等非 ASCII 字符，需要使用的协议是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "MIME"
+        },
+        {
+          "key": "B",
+          "text": "SMTP"
+        },
+        {
+          "key": "C",
+          "text": "POP3"
+        },
+        {
+          "key": "D",
+          "text": "SNMP"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "MIME（通用互联网邮件扩充）规定了邮件正文的结构与编码方式，使电子邮件能够传送非 ASCII 文本、图像、音频、视频和附件（教材 6.5.6，印刷页 300）。B SMTP 只负责传送；C POP3 负责读取；D SNMP 是网络管理协议，与邮件格式无关。"
+    },
+    {
+      "id": "net-obj-0141",
+      "sourceId": "q-0759",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "HTTP 使用的默认端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "21"
+        },
+        {
+          "key": "B",
+          "text": "25"
+        },
+        {
+          "key": "C",
+          "text": "53"
+        },
+        {
+          "key": "D",
+          "text": "80"
+        }
+      ],
+      "answer": "D",
+      "answerText": "D。",
+      "analysis": "HTTP 默认端口为 80，HTTPS 默认端口为 443（教材 6.4.3，印刷页 276）。A 21 是 FTP 控制连接；B 25 是 SMTP；C 53 是 DNS。"
+    },
+    {
+      "id": "net-obj-0142",
+      "sourceId": "q-0760",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "浏览器访问 Web 页面时，最常用的应用层协议是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "FTP"
+        },
+        {
+          "key": "B",
+          "text": "HTTP"
+        },
+        {
+          "key": "C",
+          "text": "SMTP"
+        },
+        {
+          "key": "D",
+          "text": "DHCP"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "浏览器访问 Web 页面使用 HTTP（或加密的 HTTPS）协议，采用请求／响应方式获取网页、图片等资源（教材 6.4）。A FTP 用于文件传送；C SMTP 用于发送邮件；D DHCP 用于动态分配 IP 地址。"
+    },
+    {
+      "id": "net-obj-0143",
+      "sourceId": "q-0761",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "DHCP 客户使用的 UDP 端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "53"
+        },
+        {
+          "key": "B",
+          "text": "67"
+        },
+        {
+          "key": "C",
+          "text": "68"
+        },
+        {
+          "key": "D",
+          "text": "69"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "DHCP 客户使用 UDP 端口 68，DHCP 服务器使用 UDP 端口 67（教材 6.6，印刷页 305）。A 53 是 DNS；B 67 是服务器端口；D 69 是 TFTP 的端口。"
+    },
+    {
+      "id": "net-obj-0144",
+      "sourceId": "q-0762",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "域名服务器按层次可以分为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "根域名服务器"
+        },
+        {
+          "key": "B",
+          "text": "顶级域名服务器"
+        },
+        {
+          "key": "C",
+          "text": "权限域名服务器"
+        },
+        {
+          "key": "D",
+          "text": "本地域名服务器"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "ABCD。",
+      "analysis": "域名服务器按层次分为根域名服务器、顶级域名服务器、权限域名服务器和本地域名服务器四类（教材 6.1.3，印刷页 265—266）。四项全对。"
+    },
+    {
+      "id": "net-obj-0145",
+      "sourceId": "q-0763",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于电子邮件相关协议的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "SMTP"
+        },
+        {
+          "key": "B",
+          "text": "POP3"
+        },
+        {
+          "key": "C",
+          "text": "IMAP"
+        },
+        {
+          "key": "D",
+          "text": "FTP"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "SMTP 用于发送邮件，POP3 和 IMAP 用于读取邮件，三者都与电子邮件有关。D 错误：FTP 是文件传送协议，与电子邮件无关。"
+    },
+    {
+      "id": "net-obj-0146",
+      "sourceId": "q-0764",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于 HTTP 请求方法的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "GET"
+        },
+        {
+          "key": "B",
+          "text": "POST"
+        },
+        {
+          "key": "C",
+          "text": "HEAD"
+        },
+        {
+          "key": "D",
+          "text": "SMTP"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "HTTP 常用的请求方法有 GET、POST、HEAD、PUT、DELETE、OPTIONS 等（教材 6.4.3）。D 错误：SMTP 是邮件传送协议，不是 HTTP 请求方法。"
+    },
+    {
+      "id": "net-obj-0147",
+      "sourceId": "q-0765",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "DNS 只能使用 UDP 的 53 端口工作。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "DNS 默认使用 UDP 的 53 端口，但在响应报文较长或进行区域传送时也使用 TCP 的 53 端口，并非只能用 UDP。",
+      "answerText": "×。改正：DNS 默认使用 UDP 的 53 端口，但在响应报文较长或进行区域传送时也使用 TCP 的 53 端口，并非只能用 UDP。",
+      "analysis": "DNS 以 UDP 为主是为了减少开销，但 TCP 53 同样是 DNS 的标准端口（教材 6.1.1）。"
+    },
+    {
+      "id": "net-obj-0148",
+      "sourceId": "q-0766",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "递归查询由本地域名服务器代替主机继续查询。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "递归查询中，若本地域名服务器不知道被查询域名的 IP 地址，它以 DNS 客户的身份向其他服务器继续查询，最终把结果返回给主机，而不是让主机自己再查（教材 6.1.3，印刷页 267）。"
+    },
+    {
+      "id": "net-obj-0149",
+      "sourceId": "q-0767",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "FTP 的控制连接与数据连接是两条相互独立的 TCP 连接。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "FTP 使用两条并行的 TCP 连接：控制连接传送命令与响应，数据连接传送文件内容，两者相互独立，控制信息带外传送（教材 6.2.2）。"
+    },
+    {
+      "id": "net-obj-0150",
+      "sourceId": "q-0768",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "SMTP 是用于接收电子邮件的协议。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "SMTP 是用于发送（推送）电子邮件的协议，接收邮件通常使用 POP3 或 IMAP。",
+      "answerText": "×。改正：SMTP 是用于发送（推送）电子邮件的协议，接收邮件通常使用 POP3 或 IMAP。",
+      "analysis": "SMTP 负责把邮件从用户代理推送到邮件服务器、以及在邮件服务器之间传送；读取邮件由 POP3／IMAP 完成。"
+    },
+    {
+      "id": "net-obj-0151",
+      "sourceId": "q-0769",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "MIME 使电子邮件能够传送非 ASCII 数据和附件。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "MIME 在邮件首部增加内容类型、编码方式等字段，使邮件可以携带非 ASCII 文本、图像、音频和附件（教材 6.5.6）。"
+    },
+    {
+      "id": "net-obj-0152",
+      "sourceId": "q-0770",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第08章-应用层",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "HTTP 是无状态协议，Cookie 可弥补其状态管理的不足。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "HTTP 是无状态协议，服务器不保存请求之间的关联；Cookie 由服务器生成、浏览器保存并在后续请求中携带，从而识别用户、维持会话（教材 6.4.3，印刷页 282）。"
+    },
+    {
+      "id": "net-obj-0153",
+      "sourceId": "q-0780",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列攻击中属于被动攻击的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "篡改报文"
+        },
+        {
+          "key": "B",
+          "text": "伪造报文"
+        },
+        {
+          "key": "C",
+          "text": "截获报文"
+        },
+        {
+          "key": "D",
+          "text": "拒绝服务"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "被动攻击指攻击者只窃听、分析通信内容而不改变数据流，截获（窃听）是典型代表，还包括流量分析（教材 7.1.1，印刷页 334—335）。A 篡改、B 伪造、D 拒绝服务都会改变数据或破坏服务，属于主动攻击。"
+    },
+    {
+      "id": "net-obj-0154",
+      "sourceId": "q-0781",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "DES 属于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "对称密钥体制"
+        },
+        {
+          "key": "B",
+          "text": "公钥密码体制"
+        },
+        {
+          "key": "C",
+          "text": "散列函数"
+        },
+        {
+          "key": "D",
+          "text": "数字签名算法"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "DES（数据加密标准）加密与解密使用同一密钥，属于对称密钥密码体制，分组 64 位、有效密钥 56 位（教材 7.2.1，印刷页 338）。B 公钥密码体制的典型算法是 RSA；C 散列函数如 MD5、SHA-1；D 数字签名通常基于公钥密码实现，DES 本身不是签名算法。"
+    },
+    {
+      "id": "net-obj-0155",
+      "sourceId": "q-0782",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在公钥密码体制中，A 要向 B 发送加密报文，应使用（ ）加密。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A 的公钥"
+        },
+        {
+          "key": "B",
+          "text": "A 的私钥"
+        },
+        {
+          "key": "C",
+          "text": "B 的公钥"
+        },
+        {
+          "key": "D",
+          "text": "B 的私钥"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "公钥密码体制中，发送方用接收方的公钥加密，只有接收方用自己的私钥才能解密，从而实现保密通信（教材 7.2.2，印刷页 339—340）。A 用 A 的公钥加密则只有 A 自己能解，不能发给 B；B、D 私钥不能公开用于加密（私钥用于解密或签名）。"
+    },
+    {
+      "id": "net-obj-0156",
+      "sourceId": "q-0783",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "数字签名中，发送方签名使用（ ），接收方验证签名使用（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "发送方私钥，发送方公钥"
+        },
+        {
+          "key": "B",
+          "text": "发送方公钥，发送方私钥"
+        },
+        {
+          "key": "C",
+          "text": "接收方私钥，接收方公钥"
+        },
+        {
+          "key": "D",
+          "text": "接收方公钥，接收方私钥"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "数字签名时，发送方用自己私钥对报文（或散列值）进行运算，接收方用发送方的公钥验证；由于只有发送方持有私钥，因此可鉴别发送者并防止抵赖（教材 7.3.1，印刷页 341）。B、C、D 的密钥使用关系均错误。"
+    },
+    {
+      "id": "net-obj-0157",
+      "sourceId": "q-0784",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "MD5 散列函数输出的散列值长度是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "64 位"
+        },
+        {
+          "key": "B",
+          "text": "128 位"
+        },
+        {
+          "key": "C",
+          "text": "160 位"
+        },
+        {
+          "key": "D",
+          "text": "256 位"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "MD5 是一种密码散列函数，输出 128 位散列值；SHA-1 输出 160 位（教材 7.3.1）。A 64 位是 DES 分组长度；C 160 位是 SHA-1 输出长度；D 256 位常见于 SHA-256 或 AES-256，均不是 MD5 的输出长度。"
+    },
+    {
+      "id": "net-obj-0158",
+      "sourceId": "q-0785",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "SSL／TLS 协议位于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络层"
+        },
+        {
+          "key": "B",
+          "text": "运输层"
+        },
+        {
+          "key": "C",
+          "text": "会话层"
+        },
+        {
+          "key": "D",
+          "text": "应用层"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "SSL／TLS 位于应用层与运输层之间（通常归入运输层安全协议），为 HTTP 等应用提供加密、鉴别和完整性保护（教材 7.5.2，印刷页 357—358）。A 网络层的安全协议是 IPsec；C 会话层、D 应用层的安全协议（如 PGP、SET）与 SSL／TLS 不同。"
+    },
+    {
+      "id": "net-obj-0159",
+      "sourceId": "q-0786",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "HTTPS 使用的默认端口是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "80"
+        },
+        {
+          "key": "B",
+          "text": "443"
+        },
+        {
+          "key": "C",
+          "text": "8080"
+        },
+        {
+          "key": "D",
+          "text": "21"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "HTTPS 即 HTTP over TLS／SSL，默认端口为 443（教材 7.5.2）。A 80 是 HTTP 默认端口；C 8080 常用作 HTTP 代理或备用端口；D 21 是 FTP 控制连接端口。"
+    },
+    {
+      "id": "net-obj-0160",
+      "sourceId": "q-0787",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "防火墙的主要功能是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "检测并清除计算机病毒"
+        },
+        {
+          "key": "B",
+          "text": "对进出网络边界的通信实施访问控制"
+        },
+        {
+          "key": "C",
+          "text": "对报文进行加密"
+        },
+        {
+          "key": "D",
+          "text": "为邮件提供加密存储"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "防火墙是部署在可信内部网络与不可信外部网络之间、按安全策略对进出通信实施访问控制的技术（教材 7.6.1，印刷页 364）。A 查杀病毒是防病毒软件的功能；C 加密由密码技术完成；D 邮件加密存储由应用层安全机制完成。"
+    },
+    {
+      "id": "net-obj-0161",
+      "sourceId": "q-0788",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "拒绝服务攻击主要破坏信息安全的（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "保密性"
+        },
+        {
+          "key": "B",
+          "text": "完整性"
+        },
+        {
+          "key": "C",
+          "text": "可用性"
+        },
+        {
+          "key": "D",
+          "text": "不可否认性"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": "拒绝服务攻击通过耗尽目标主机的带宽、连接数或处理能力，使其无法为合法用户提供服务，破坏的是可用性（教材 7.1.1，印刷页 335）。A 保密性对应窃听，B 完整性对应篡改，D 不可否认性对应数字签名，均不是拒绝服务攻击的主要目标。"
+    },
+    {
+      "id": "net-obj-0162",
+      "sourceId": "q-0789",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "RSA 算法的安全性主要基于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "大整数分解的困难性"
+        },
+        {
+          "key": "B",
+          "text": "离散对数问题"
+        },
+        {
+          "key": "C",
+          "text": "对称密钥长度"
+        },
+        {
+          "key": "D",
+          "text": "散列函数的单向性"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": "RSA 的安全性基于大整数分解的困难性：已知 n=pq 求 p、q 在计算上不可行，从而无法由公钥推出私钥（教材 7.2.2，印刷页 339）。B 离散对数问题是 ElGamal、ECC 等的基础；C、D 与 RSA 的安全性依据无关。"
+    },
+    {
+      "id": "net-obj-0163",
+      "sourceId": "q-0790",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "11",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于主动攻击的有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "篡改"
+        },
+        {
+          "key": "B",
+          "text": "伪造"
+        },
+        {
+          "key": "C",
+          "text": "重放"
+        },
+        {
+          "key": "D",
+          "text": "截获"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "主动攻击会改变数据或伪造数据流，包括篡改、伪造、重放、拒绝服务等（教材 7.1.1）。D 错误：截获只窃听、不改变数据，属于被动攻击。"
+    },
+    {
+      "id": "net-obj-0164",
+      "sourceId": "q-0791",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "12",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "下列属于对称密钥密码体制算法的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "DES"
+        },
+        {
+          "key": "B",
+          "text": "AES"
+        },
+        {
+          "key": "C",
+          "text": "IDEA"
+        },
+        {
+          "key": "D",
+          "text": "RSA"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "DES、AES、IDEA 都是对称密钥密码算法。D 错误：RSA 是公开密钥密码算法，加密与解密使用不同密钥。"
+    },
+    {
+      "id": "net-obj-0165",
+      "sourceId": "q-0792",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "13",
+      "category": "objective",
+      "type": "multi",
+      "typeLabel": "多选题",
+      "question": "数字签名应满足的功能包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "报文鉴别"
+        },
+        {
+          "key": "B",
+          "text": "报文完整性"
+        },
+        {
+          "key": "C",
+          "text": "不可否认"
+        },
+        {
+          "key": "D",
+          "text": "提高传输速率"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "ABC。",
+      "analysis": "数字签名应满足三项功能：报文鉴别（确认发送者）、报文完整性（报文未被篡改）、不可否认（发送方事后不能抵赖）（教材 7.3.1，印刷页 341—342）。D 错误：数字签名会增加计算与传输开销，不能提高传输速率。"
+    },
+    {
+      "id": "net-obj-0166",
+      "sourceId": "q-0793",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "14",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "对称密钥体制中，加密密钥与解密密钥是相同的。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "对称密钥体制又称常规密钥体制，加密与解密使用同一密钥，因此密钥必须由通信双方共享并保密（教材 7.2.1）。"
+    },
+    {
+      "id": "net-obj-0167",
+      "sourceId": "q-0794",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "15",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "公钥密码体制中，公钥可以公开，私钥必须保密。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "公钥密码体制中，加密密钥（公钥）向公众公开，解密密钥（私钥）由接收方自己保密；由公钥在计算上不能推出私钥（教材 7.2.2）。"
+    },
+    {
+      "id": "net-obj-0168",
+      "sourceId": "q-0795",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "16",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "数字签名使用接收方的公钥对报文进行签名。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "数字签名使用发送方自己的私钥对报文（或其散列值）进行签名，接收方用发送方的公钥验证，而不是用接收方的公钥签名。",
+      "answerText": "×。改正：数字签名使用发送方自己的私钥对报文（或其散列值）进行签名，接收方用发送方的公钥验证，而不是用接收方的公钥签名。",
+      "analysis": "若用接收方公钥签名，则任何人都能验证，无法确认发送者身份，也不能防止发送方抵赖。"
+    },
+    {
+      "id": "net-obj-0169",
+      "sourceId": "q-0796",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "17",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "MD5 是一种对称加密算法。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "MD5 是一种密码散列函数（单向散列算法），不是对称加密算法；它用于产生报文摘要、检验完整性。",
+      "answerText": "×。改正：MD5 是一种密码散列函数（单向散列算法），不是对称加密算法；它用于产生报文摘要、检验完整性。",
+      "analysis": "散列函数不可逆，不能用于加密解密；MD5 输出 128 位散列值，常与数字签名配合使用。"
+    },
+    {
+      "id": "net-obj-0170",
+      "sourceId": "q-0797",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "18",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "防火墙可以防止来自内部网络的攻击行为。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": false,
+      "correction": "防火墙部署在内部网络与外部网络的边界上，主要防范来自外部网络的攻击，不能防止来自内部网络的攻击行为。",
+      "answerText": "×。改正：防火墙部署在内部网络与外部网络的边界上，主要防范来自外部网络的攻击，不能防止来自内部网络的攻击行为。",
+      "analysis": "防火墙是边界访问控制技术；内部人员的越权、泄露等威胁需要身份认证、审计、入侵检测等内部防护措施。"
+    },
+    {
+      "id": "net-obj-0171",
+      "sourceId": "q-0798",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "第09章-网络安全",
+      "number": "19",
+      "category": "objective",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "question": "报文鉴别可以同时验证报文的发送者身份和报文完整性。",
+      "options": [
+        {
+          "key": "true",
+          "text": "正确"
+        },
+        {
+          "key": "false",
+          "text": "错误"
+        }
+      ],
+      "answer": true,
+      "answerText": "√。",
+      "analysis": "报文鉴别包含两方面内容：鉴别报文发送者（实体鉴别）和鉴别报文完整性（报文未被篡改），可用 MAC 或数字签名实现（教材 7.3.1）。"
+    },
+    {
+      "id": "net-obj-0172",
+      "sourceId": "q-0803",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列选项中，属于网络性能指标「时延带宽积」定义的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "链路长度与传播速度之比"
+        },
+        {
+          "key": "B",
+          "text": "发送时延与传播时延之和"
+        },
+        {
+          "key": "C",
+          "text": "传播时延与链路带宽的乘积"
+        },
+        {
+          "key": "D",
+          "text": "链路带宽与往返时间之比"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0173",
+      "sourceId": "q-0804",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在 ISO/OSI 参考模型中，负责在相邻结点之间实现无差错数据传输的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "物理层"
+        },
+        {
+          "key": "B",
+          "text": "数据链路层"
+        },
+        {
+          "key": "C",
+          "text": "网络层"
+        },
+        {
+          "key": "D",
+          "text": "运输层"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0174",
+      "sourceId": "q-0805",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "按覆盖范围由小到大排列，正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "局域网、个人区域网、城域网、广域网"
+        },
+        {
+          "key": "B",
+          "text": "个人区域网、局域网、城域网、广域网"
+        },
+        {
+          "key": "C",
+          "text": "城域网、局域网、广域网、个人区域网"
+        },
+        {
+          "key": "D",
+          "text": "个人区域网、城域网、局域网、广域网"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0175",
+      "sourceId": "q-0806",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列 IP 地址中属于 B 类地址的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "128.11.3.31"
+        },
+        {
+          "key": "B",
+          "text": "190.11.3.31"
+        },
+        {
+          "key": "C",
+          "text": "201.11.3.31"
+        },
+        {
+          "key": "D",
+          "text": "226.11.3.31"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0176",
+      "sourceId": "q-0807",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列传输媒体中，抗电磁干扰能力最强、传输带宽最大的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "双绞线"
+        },
+        {
+          "key": "B",
+          "text": "同轴电缆"
+        },
+        {
+          "key": "C",
+          "text": "光纤"
+        },
+        {
+          "key": "D",
+          "text": "无线电波"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0177",
+      "sourceId": "q-0808",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "关于模拟信号与数字信号，下列说法中错误的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "数字信号比模拟信号更便于加密"
+        },
+        {
+          "key": "B",
+          "text": "模拟信号在传输中失真后难以恢复"
+        },
+        {
+          "key": "C",
+          "text": "数字信号不需要任何转换即可在普通电话线上远距离传输"
+        },
+        {
+          "key": "D",
+          "text": "模拟数据可以经 PCM 转换为数字信号后再传输"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0178",
+      "sourceId": "q-0809",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列协议中，用于把 IP 地址解析为 MAC 地址的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "ARP"
+        },
+        {
+          "key": "B",
+          "text": "RARP"
+        },
+        {
+          "key": "C",
+          "text": "ICMP"
+        },
+        {
+          "key": "D",
+          "text": "IGMP"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0179",
+      "sourceId": "q-0810",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列关于电子邮件协议的叙述中，正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "SMTP 用于接收邮件，POP3 用于发送邮件"
+        },
+        {
+          "key": "B",
+          "text": "用户代理把邮件交付给发送方邮件服务器使用 SMTP"
+        },
+        {
+          "key": "C",
+          "text": "POP3 使用 TCP 的 25 端口"
+        },
+        {
+          "key": "D",
+          "text": "IMAP 不能在服务器上管理邮件"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0180",
+      "sourceId": "q-0811",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "体系结构中「对等层之间所交换的数据单元」称为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "服务数据单元 SDU"
+        },
+        {
+          "key": "B",
+          "text": "协议数据单元 PDU"
+        },
+        {
+          "key": "C",
+          "text": "服务访问点 SAP"
+        },
+        {
+          "key": "D",
+          "text": "接口控制信息 ICI"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0181",
+      "sourceId": "q-0812",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（一）",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "关于网络层 IP 协议的特点，下列叙述正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "面向连接、可靠交付"
+        },
+        {
+          "key": "B",
+          "text": "无连接、尽最大努力交付、不保证可靠"
+        },
+        {
+          "key": "C",
+          "text": "提供端到端的流量控制"
+        },
+        {
+          "key": "D",
+          "text": "保证分组按序到达"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "第 1 题：时延带宽积 = 传播时延 × 带宽，表示链路中「正在传播的比特数」，又称以比特为单位的链路长度。\n第 2 题：数据链路层在相邻结点间的链路上传输以帧为单位的数据，通过 CRC 检错、确认与重传实现无差错传输。\n第 3 题：个人区域网（PAN，约 10 m）→ 局域网（LAN）→ 城域网（MAN）→ 广域网（WAN）。\n第 4 题：B 类地址第一个字节为 128~191。A 类为 1~126，C 类为 192~223，226 属 D 类（多播）。\n第 5 题：光纤靠光信号传输，不受电磁干扰，频带宽、损耗小、保密性好；无线电波易受干扰，双绞线和同轴电缆带宽较小。\n第 6 题：数字信号在普通电话线上远距离传输必须先经调制解调器（MODEM）变换为模拟信号，C 错误。\n第 7 题：ARP 把 IP 地址解析为 MAC 地址；RARP 反向解析；ICMP 用于差错与询问报文；IGMP 用于多播组管理。\n第 8 题：用户代理把邮件交给发送方邮件服务器、以及邮件服务器之间传送邮件都用 SMTP；接收邮件用 POP3 或 IMAP，POP3 使用 110 端口，IMAP 在服务器上管理邮件，故只有 B 正确。\n第 9 题：对等层之间传送的数据单元就是该层的协议数据单元 PDU。\n第 10 题：IP 提供无连接的、尽最大努力交付的服务，不保证可靠、不保证按序、无端到端流量控制，可靠性由运输层（如 TCP）负责。"
+    },
+    {
+      "id": "net-obj-0182",
+      "sourceId": "q-0824",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "1",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "计算机网络的主要功能是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "只能进行数据通信"
+        },
+        {
+          "key": "B",
+          "text": "数据通信与资源共享"
+        },
+        {
+          "key": "C",
+          "text": "完全替代邮政通信系统"
+        },
+        {
+          "key": "D",
+          "text": "只能进行分布式计算"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0183",
+      "sourceId": "q-0825",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "2",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "总线型局域网的拓扑结构中，所有结点都连接到一条公共传输媒体上，其优点是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "可靠性高，任一结点故障不影响网络"
+        },
+        {
+          "key": "B",
+          "text": "结构简单、成本低、易于扩充"
+        },
+        {
+          "key": "C",
+          "text": "便于故障定位"
+        },
+        {
+          "key": "D",
+          "text": "便于实现流量控制"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0184",
+      "sourceId": "q-0826",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "3",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在一个 TCP 连接中，发送方某报文段的序号为 500，共携带 200 字节数据，则接收方正确收到该报文段后返回的确认号应为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "500"
+        },
+        {
+          "key": "B",
+          "text": "700"
+        },
+        {
+          "key": "C",
+          "text": "701"
+        },
+        {
+          "key": "D",
+          "text": "200"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0185",
+      "sourceId": "q-0827",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "4",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "关于 IP 地址与 MAC 地址，下列说法正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "IP 地址随主机在不同网络间移动而改变，MAC 地址不变"
+        },
+        {
+          "key": "B",
+          "text": "MAC 地址随主机在不同网络间移动而改变"
+        },
+        {
+          "key": "C",
+          "text": "路由器转发分组时改写分组的源 MAC 地址和目的 IP 地址"
+        },
+        {
+          "key": "D",
+          "text": "路由器的每个接口可以没有 IP 地址"
+        }
+      ],
+      "answer": "A",
+      "answerText": "A。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0186",
+      "sourceId": "q-0828",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "5",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "下列关于分组交换与报文交换的叙述中，正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "报文交换不需要存储转发"
+        },
+        {
+          "key": "B",
+          "text": "分组交换把报文划分成较小的分组，可提高线路利用率和降低时延"
+        },
+        {
+          "key": "C",
+          "text": "分组交换不产生额外开销"
+        },
+        {
+          "key": "D",
+          "text": "报文交换一定比分组交换时延小"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0187",
+      "sourceId": "q-0829",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "6",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在 TCP 的滑动窗口机制中，发送窗口的大小取决于（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "只取决于接收窗口"
+        },
+        {
+          "key": "B",
+          "text": "只取决于拥塞窗口"
+        },
+        {
+          "key": "C",
+          "text": "取接收窗口与拥塞窗口中的较小者"
+        },
+        {
+          "key": "D",
+          "text": "取接收窗口与拥塞窗口中的较大者"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0188",
+      "sourceId": "q-0830",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "7",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "关于应用层协议所使用的传输层服务，下列说法正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "FTP 使用 UDP，DNS 只使用 TCP"
+        },
+        {
+          "key": "B",
+          "text": "FTP 使用 TCP，DNS 主要使用 UDP"
+        },
+        {
+          "key": "C",
+          "text": "HTTP 使用 UDP，SMTP 使用 UDP"
+        },
+        {
+          "key": "D",
+          "text": "Telnet 使用 UDP，DNS 使用 TCP"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0189",
+      "sourceId": "q-0831",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "8",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在 CIDR 中，网络前缀为 192.168.16.0/22 的地址块共包含多少个可分配给主机的 IP 地址（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1024"
+        },
+        {
+          "key": "B",
+          "text": "1022"
+        },
+        {
+          "key": "C",
+          "text": "512"
+        },
+        {
+          "key": "D",
+          "text": "510"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0190",
+      "sourceId": "q-0832",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "9",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "交换机端口收到一个完整帧后先存入缓存，再查表并从相应端口转发出去。下列叙述中正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "这个过程会改变帧的内容"
+        },
+        {
+          "key": "B",
+          "text": "这个过程适用于共享式总线上各站点发送的帧"
+        },
+        {
+          "key": "C",
+          "text": "转发前交换机可根据帧首部中的目的 MAC 地址查表"
+        },
+        {
+          "key": "D",
+          "text": "交换机必须把帧广播到所有端口"
+        }
+      ],
+      "answer": "C",
+      "answerText": "C。",
+      "analysis": ""
+    },
+    {
+      "id": "net-obj-0191",
+      "sourceId": "q-0833",
+      "subject": "计算机网络（341 网络技术与应用）",
+      "source": "考研刷题系统",
+      "chapter": "计算机网络 · 模拟试卷（二）",
+      "number": "10",
+      "category": "objective",
+      "type": "single",
+      "typeLabel": "单选题",
+      "question": "在传统以太网中，若争用期为 51.2 μ s 、数据率为 10 Mbit/s，则最短帧长为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "512 字节"
+        },
+        {
+          "key": "B",
+          "text": "64 字节"
+        },
+        {
+          "key": "C",
+          "text": "46 字节"
+        },
+        {
+          "key": "D",
+          "text": "1500 字节"
+        }
+      ],
+      "answer": "B",
+      "answerText": "B。",
+      "analysis": "第 1 题：计算机网络的主要功能是数据通信和资源共享（硬件、软件、数据资源），「完全替代邮政通信系统」「只能进行分布式计算」都过于绝对，故 B 正确。\n第 2 题：总线型拓扑用一条公共传输媒体连接所有结点，结构简单、成本低、易于扩充；其缺点是可靠性较差、故障定位困难、不易实现流量控制，故 A、C、D 错误。\n第 3 题：TCP 是面向字节流的，序号和确认号都以字节为单位。确认号表示「期望收到对方下一个报文段的第一个数据字节的序号」，即 500+200=700，故选 B（不是 701，也不等于序号 500）。\n第 4 题：IP 地址标识主机（接口）与所在网络的连接，主机移动到另一网络时 IP 地址必须改变，而 MAC 地址由网卡硬件决定、保持不变；路由器转发时只改写 MAC 帧的地址，不改变分组的源、目的 IP 地址；路由器的每个接口都必须有 IP 地址，故只有 A 正确。\n第 5 题：分组交换把长报文划分为较小的分组并采用存储转发，分组可经不同路径并行传输，因而线路利用率高、时延较小；但分组要附加首部，会产生额外开销，B 正确。\n第 6 题：TCP 的发送窗口 = 接收窗口与拥塞窗口中的较小者（W=min(rwnd,cwnd)），既受接收方接收能力限制，也受网络拥塞程度限制，故选 C。\n第 7 题：FTP、HTTP、SMTP、Telnet 都基于 TCP；DNS 主要用于 UDP 的 53 端口，仅在区域传送等少数场合使用 TCP，故 B 正确。\n第 8 题：/22 的前缀长度为 22 位，主机号位数 =32-22=10，地址块内共有 210=1024 个地址，除去主机号全 0 的网络地址和主机号全 1 的广播地址，可分配给主机的地址为 210-2=1022 个。注意：「/22 包含 4 个 C 类网络」说的是 1024 个**地址**，可分配主机数要再减 2。\n第 9 题：交换机工作于数据链路层，采用存储转发方式，收到完整帧后根据帧首部中的目的 MAC 地址查交换表（转发表）并从相应端口转发；帧的内容不会改变；交换机用于交换式以太网而非共享式总线；只有目的地址未知或为广播地址时才向所有端口（除输入端口外）转发，故 C 正确。\n第 10 题：最短帧长 = 争用期 × 数据率 =51.2× 10-6 s× 10× 106 bit/s=512 bit=512/8=64 字节，故选 B。46 字节是数据字段的最小长度（64-18），不要混淆。"
+    }
+  ]
+}
